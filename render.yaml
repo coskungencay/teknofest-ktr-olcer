@@ -1,0 +1,21 @@
+# Render Blueprint — KTR Ölçer FastAPI backend
+# https://render.com/docs/blueprint-spec
+#
+# Render panelinde: New + > Blueprint -> bu repoyu seç. Servis otomatik kurulur.
+# (Ücretsiz plan; cold start olabilir ve disk geçicidir — geçmiş kalıcı değildir.)
+services:
+  - type: web
+    name: teknofest-ktr-olcer-api
+    runtime: python
+    plan: free
+    region: frankfurt
+    buildCommand: "pip install --upgrade pip && pip install '.[web,pdf]'"
+    startCommand: "uvicorn ktr_olcer.web.app:app --host 0.0.0.0 --port $PORT"
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      # Frontend origin'i kısıtlamak istersen Vercel URL'ini yaz (örn.
+      # https://teknofest-ktr-olcer.vercel.app). Boş/"*" = tüm origin'lere açık.
+      - key: KTR_WEB_CORS_ORIGINS
+        value: "*"

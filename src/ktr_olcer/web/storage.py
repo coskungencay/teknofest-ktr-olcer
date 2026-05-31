@@ -39,8 +39,13 @@ class Storage:
     def from_env(cls) -> "Storage":
         import os
 
-        reports = Path(os.getenv("KTR_WEB_REPORTS_DIR") or "reports/web")
-        uploads = Path(os.getenv("KTR_WEB_UPLOADS_DIR") or "uploads/web")
+        # Vercel (ve benzeri serverless) yalnızca /tmp'ye yazılabilir; orası
+        # geçici/instance-bazlıdır (geçmiş kalıcı olmaz).
+        serverless = bool(os.getenv("VERCEL") or os.getenv("AWS_LAMBDA_FUNCTION_NAME"))
+        default_reports = "/tmp/ktr/reports" if serverless else "reports/web"
+        default_uploads = "/tmp/ktr/uploads" if serverless else "uploads/web"
+        reports = Path(os.getenv("KTR_WEB_REPORTS_DIR") or default_reports)
+        uploads = Path(os.getenv("KTR_WEB_UPLOADS_DIR") or default_uploads)
         return cls(reports, uploads)
 
     # --- kimlik / yollar ---

@@ -1,6 +1,9 @@
 import type { AnalysisListItem, AnalyzeOptions, NormalizedResult } from "../types";
 
-const BASE = "/api";
+// API kök adresi. Aynı sunucu frontend'i de servis ediyorsa boş bırakılır (göreli /api).
+// Frontend ayrı (örn. Vercel) ve backend başka yerdeyse VITE_API_BASE ile mutlak URL verilir.
+const API_ROOT = (import.meta.env.VITE_API_BASE ?? "").replace(/\/$/, "");
+const BASE = `${API_ROOT}/api`;
 
 async function jsonOrThrow<T>(res: Response): Promise<T> {
   if (!res.ok) {

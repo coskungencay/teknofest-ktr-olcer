@@ -41,9 +41,18 @@ def create_app(storage: Storage | None = None) -> FastAPI:
     )
     app.state.storage = storage or Storage.from_env()
 
+    # CORS: frontend ayrı bir origin'de (örn. Vercel) olabilir. KTR_WEB_CORS_ORIGINS
+    # virgülle ayrılmış origin listesi alır; verilmezse public API için "*".
+    import os
+    _origins_env = os.getenv("KTR_WEB_CORS_ORIGINS", "").strip()
+    if _origins_env:
+        allow_origins = [o.strip() for o in _origins_env.split(",") if o.strip()]
+    else:
+        allow_origins = ["*"]
     app.add_middleware(
         CORSMiddleware,
-        allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+        allow_origins=allow_origins,
+        allow_credentials=False,  # kimlik bilgisi/cookie kullanılmıyor; "*" ile uyumlu
         allow_methods=["*"],
         allow_headers=["*"],
     )

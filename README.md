@@ -132,6 +132,30 @@ bu kararlı yapıya bağlıdır.
 
 > Web arayüzü de resmi jüri değildir; aynı yasal uyarı dashboard'da gösterilir.
 
+## Yayına Alma (Deploy) — Vercel (frontend) + Render (backend)
+Frontend statik olarak Vercel'de, FastAPI backend Render'da çalışır. (Vercel serverless
+PyMuPDF + dosya sistemi + ~4.5MB gövde limiti nedeniyle tek başına bu backend'e uygun değil.)
+
+**1) Backend → Render**
+- Render → **New + → Blueprint** → bu repoyu seç (`render.yaml` otomatik algılanır).
+- Servis kalkınca URL'i not al: `https://teknofest-ktr-olcer-api.onrender.com`
+- (İstersen `KTR_WEB_CORS_ORIGINS` env'ini Vercel URL'inle sınırla; varsayılan `*`.)
+- Doğrula: `https://<render-url>/api/health` → `{"ok": true}`
+
+**2) Frontend → Vercel**
+- Vercel → **Add New → Project** → bu repoyu import et.
+- Ayarlar `vercel.json`'dan gelir (build: `frontend`, output: `frontend/dist`).
+- **Environment Variables** → `VITE_API_BASE = https://<render-url>` ekle (build zamanında gömülür).
+- Deploy et → `https://teknofest-ktr-olcer.vercel.app` herkese açık.
+
+Notlar:
+- Render ücretsiz planında ilk istekte cold start (~30 sn) olabilir; disk geçicidir
+  (analiz geçmişi instance yeniden başlayınca sıfırlanır). Kalıcı geçmiş için Render disk
+  eklentisi veya bir DB gerekir.
+- Büyük PDF'ler (ör. 20MB+) Render'da sorunsuz; tek-servis (Render) deploy de mümkün:
+  `pip install '.[web,pdf]'` + `uvicorn ktr_olcer.web.app:app` aynı serviste frontend'i de sunar
+  (önce `cd frontend && npm run build`).
+
 ## Testler
 ```bash
 pytest -q                          # CLI + web backend
