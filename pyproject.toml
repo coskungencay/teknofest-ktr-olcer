@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ktr-olcer"
+version = "0.1.0"
+description = "TEKNOFEST A1 Lise KTR raporlarını şablona göre otomatik ön değerlendiren yerel CLI aracı."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "ASPAN Roket Takımı" }]
+keywords = ["teknofest", "roket", "ktr", "rubric", "scoring"]
+
+dependencies = [
+    "pydantic>=2.5",
+    "pyyaml>=6.0",
+    "jinja2>=3.1",
+    "python-docx>=1.1",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+# PDF desteği ikili (binary) tekerlek gerektirir; bazı Python sürümlerinde
+# wheel gecikebilir. Bu yüzden ayrı bir extra olarak tutuluyor.
+pdf = [
+    "pymupdf>=1.23",
+    "pdfplumber>=0.10",
+]
+web = [
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    "python-multipart>=0.0.9",
+]
+dev = [
+    "pytest>=7.4",
+    "httpx>=0.27",
+]
+
+[project.scripts]
+ktr-olcer = "ktr_olcer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ktr_olcer = ["templates_html/*.j2", "templates_html/*.html", "rubrics/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

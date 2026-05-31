@@ -1,0 +1,775 @@
+# =====================================================================
+# A1 KTR Rubric Manifest — TEKNOFEST 2026 Roket Yarışması A1 Lise KTR
+# =====================================================================
+# Bu dosya resmi kontrol listesidir (insan-doğrulanmış). TemplateParser
+# resmi şablondan çıkarır; bu manifest referans alınır.
+#
+# Puan toplamı manifestten hesaplanır (rapor spec: max_points manifestten).
+# evidence türleri: text, table, equation, figure, cad, screenshot, video,
+#                   file_attachment, calculation, written_confirmation, reference
+# hard_constraints anahtarları: ktr_olcer/constants.py:HARD_CONSTRAINTS
+# =====================================================================
+
+version: a1_ktr_2026
+title: "TEKNOFEST 2026 Roket Yarışması A1 Lise Kritik Tasarım Raporu (KTR)"
+category: A1
+
+global_rules:
+  - "Rapor bilimsel makale formatında olmalı."
+  - "Bölüm başlıkları korunmalı; şablondaki maddeler silinmemeli."
+  - "Cevaplar ilgili CEVAP alanının altında verilmelidir."
+  - "Placeholder metinler gerçek cevap sayılmaz."
+  - "Puanlı maddeler numerik puana dahildir."
+  - "Puansız maddeler numerik puana dahil değildir ama zorunlu/bonus/diskalifiye riski olarak takip edilir."
+  - "'Aksi halde elenecektir / diskalifiye edilecektir / değerlendirmeye alınmayacaktır' ifadeleri kritik risk etiketi alır."
+
+filename_rules:
+  ktr_pattern_note: "Hedefirtifa_kategori_takimadi_takimID_KTR.pdf — hedef irtifa feet tam sayı; kategori A1/A2/A3/A5/A6/A7; takım adında Türkçe karakter/boşluk/simge yok; takım ID T3KYS uyumlu."
+  allowed_categories: ["A1", "A2", "A3", "A5", "A6", "A7"]
+  require_pdf_for_ktr: true
+
+attachments:
+  - key: checklist
+    label: "Kontrol Listesi (EK-12)"
+    points: 15
+    filename_keyword: ""
+    required_extension: ""
+    note: "EK-12 şablonuna uygun doldurulmalı."
+  - key: mass_budget
+    label: "Kütle Bütçesi"
+    points: 20
+    filename_keyword: "kutlebutcesi"
+    required_extension: ".xlsx"
+    note: "Yayınlanan şablon formatında, OpenRocket ile eşleşmeli. Dosya adı: hedefirtifa_kategori_takimadi_takimID_kutlebutcesi.xlsx"
+  - key: openrocket_output
+    label: "OpenRocket Tasarım Bilgi Çıktısı"
+    points: 10
+    filename_keyword: "tasarimciktisi"
+    required_extension: ".pdf"
+    note: "File > Print Design Info, tüm seçenekler işaretli, PDF. Dosya adı: hedefirtifa_kategori_takimadi_takimID_tasarimciktisi.pdf"
+
+sections:
+  # ------------------------------------------------------------------- #
+  - id: COVER
+    title: "Kapak ve Özet"
+    order: 0
+    notes: "Puansız ama zorunlu kimlik/özet alanları."
+    requirements:
+      - id: COVER.i
+        label: "Yarışma kategorisi ve takım kimliği"
+        full_text: "Yarışma kategorisi ve takım kimliği bulunmalı; yazar/takım bilgileri doldurulmalı."
+        points: null
+        is_unscored: true
+        is_required: true
+        keywords: ["kategori", "takım", "takim", "takım id", "a1", "lise"]
+        required_evidence_types: [text]
+      - id: COVER.ii
+        label: "Özet (tek paragraf, ≤1500 karakter, referanssız)"
+        full_text: "Özet tek paragraf olmalı, 1500 karakteri geçmemeli, referans numarası içermemeli; sistem mimarisi, analiz ve temel sonuçları kapsamalı."
+        points: null
+        is_unscored: true
+        is_required: true
+        keywords: ["özet", "ozet", "sistem mimarisi", "analiz", "sonuç", "sonuc"]
+        required_evidence_types: [text]
+        rubric_notes: "Karakter sınırı 1500; referans [n] içermemeli."
+
+  # ------------------------------------------------------------------- #
+  - id: I
+    title: "Terimler"
+    order: 1
+    requirements:
+      - id: I.i
+        label: "Sembol ve kısaltmalar birimleriyle tanımlanmalı"
+        full_text: "Makalede kullanılan tüm sembol ve kısaltmalar birimleriyle tanımlanmalı. Yaygın olmayan terimler ilk geçtiği yerde tanımlanmalı. Beklenen semboller: h, v, m, Cd, Cp, CG, CP, Mach, t, F, g."
+        points: 10
+        keywords: ["terim", "sembol", "kısaltma", "kisaltma", "birim", "tanım", "tanim", "cd", "cp", "mach"]
+        required_evidence_types: [text, table]
+        rubric_notes: "En az ~10 terim/sembol beklenir; birim veya açıklama aranır."
+
+  # ------------------------------------------------------------------- #
+  - id: II
+    title: "Giriş"
+    order: 2
+    requirements:
+      - id: II.i
+        label: "Ters üçgen giriş yapısı (genel konu → problem → çözüm → hipotez)"
+        full_text: "Genel konu, özel araştırma konuları, karşılaşılan problemler, çözüm yaklaşımları, hipotez/yöntemler. 5000 karakteri geçmemeli."
+        points: 10
+        keywords: ["roket", "görev", "gorev", "problem", "çözüm", "cozum", "hipotez", "yöntem", "yontem", "alt sistem"]
+        required_evidence_types: [text]
+        rubric_notes: "Karakter sınırı 5000."
+
+  # ------------------------------------------------------------------- #
+  - id: III
+    title: "Genel Hususlar"
+    order: 3
+    counter_check: { section_id: "III", expected_total: 7, note: "Bu kısımdaki toplam 7 adet gereksinim." }
+    requirements:
+      - id: III.i
+        label: "ÖTR-KTR genel husus farkları ve gerekçeleri"
+        full_text: "ÖTR-KTR genel husus farkları, değişen parametreler, gerekçeler ve uçuş performansına etkiler."
+        points: 1
+        keywords: ["ötr", "ktr", "fark", "parametre", "gerekçe", "gerekce", "uçuş performansı", "ucus performansi"]
+        required_evidence_types: [text]
+        hard_constraints: []
+      - id: III.ii
+        label: "Takım 6-15 kişi; sayı yazılı teyit"
+        full_text: "Takım 6-15 kişi arası olmalı; kişi sayısı yazılı olarak teyit edilmeli."
+        points: 1
+        keywords: ["takım", "takim", "kişi", "kisi", "üye", "uye", "sayı", "sayi"]
+        required_evidence_types: [text, written_confirmation]
+        hard_constraints: ["team_size_6_15"]
+      - id: III.iii
+        label: "A1: tüm üyeler lise öğrencisi; TC numaraları"
+        full_text: "A1 için tüm üyeler lise öğrencisi olmalı; TC vatandaşlık numaraları belirtilmiş olmalı."
+        points: 1
+        keywords: ["lise", "öğrenci", "ogrenci", "tc", "kimlik", "vatandaşlık", "vatandaslik"]
+        required_evidence_types: [text, written_confirmation]
+        hard_constraints: ["a1_all_highschool"]
+      - id: III.iv
+        label: "ÖTR/KTR hedef irtifa; fark <%5; m ve ft"
+        full_text: "ÖTR ve KTR hedef irtifa değerleri; fark %5'ten düşük kanıtlanmalı; metre ve feet cinsinden verilmelidir."
+        points: 1
+        keywords: ["hedef irtifa", "irtifa", "feet", "ft", "metre", "%5", "fark"]
+        required_evidence_types: [text, calculation]
+        hard_constraints: ["otr_ktr_alt_diff_max_5pct", "altitude_m_and_ft"]
+      - id: III.v
+        label: "Üyeler A Grubu başka takımda değil; yazılı teyit"
+        full_text: "Takım üyelerinin A Grup içindeki başka bir takımda yer almadığı yazılı teyit edilmeli."
+        points: 1
+        keywords: ["a grup", "başka takım", "baska takim", "teyit", "yer almadığı"]
+        required_evidence_types: [text, written_confirmation]
+      - id: III.vi
+        label: "Önceki derece kurallarına uyum"
+        full_text: "Önceki derece kurallarına uyum; varsa dereceler listelenmeli ve uygunluk teyidi verilmeli."
+        points: 1
+        keywords: ["derece", "önceki", "onceki", "uygunluk", "teyit"]
+        required_evidence_types: [text, written_confirmation]
+      - id: III.vii
+        label: "Danışman uygun nitelik; 18+; yazılı teyit"
+        full_text: "Danışmanın uygun niteliği; öğretmen/akademisyen/eğitmen/roket deneyimli ve 18+; yazılı teyit."
+        points: 1
+        keywords: ["danışman", "danisman", "öğretmen", "ogretmen", "akademisyen", "eğitmen", "egitmen", "18"]
+        required_evidence_types: [text, written_confirmation]
+        hard_constraints: ["advisor_qualified_18plus"]
+
+  # ------------------------------------------------------------------- #
+  - id: IV
+    title: "Operasyonel Konsept"
+    order: 4
+    counter_check: { section_id: "IV", expected_total: 2, note: "Bu kısımdaki toplam 2 adet gereksinim (IV.ii sayacı)." }
+    requirements:
+      - id: IV.i
+        label: "Operasyon konsepti, uçuş grafiği/tablosu, x1-x5/t1"
+        full_text: "Operasyon konsepti ve uçuş grafiği/tablosu. x1-x5 ve t1 değerleri takım roketi için hesaplanmalı. İrtifa m ve ft; görev yükü ve roket farklı paraşütlerle kurtarılmalı; birincil paraşüt yere x5 metre kala açılmalı."
+        points: 10
+        keywords: ["x1", "x2", "x3", "x4", "x5", "t0", "t1", "uçuş grafiği", "ucus grafigi", "tablo", "irtifa", "paraşüt", "parasut", "apogee"]
+        required_evidence_types: [text, table, figure, calculation]
+        hard_constraints: ["x1_x5_t1_values", "flight_table_or_graph", "altitude_m_and_ft", "payload_separate_parachute", "primary_parachute_x5_open"]
+      - id: IV.ii
+        label: "Roket ve görev yükü konum belirleyici sistemler; yer istasyonu mimarisi"
+        full_text: "Roket ve görev yükü için ayrı ayrı konum belirleyici sistemler; GPS/radyo/verici; yer istasyonu veri mimarisi."
+        points: 3
+        keywords: ["gps", "radyo", "verici", "konum", "yer istasyonu", "veri mimarisi", "telemetri"]
+        required_evidence_types: [text, figure]
+
+  # ------------------------------------------------------------------- #
+  - id: V
+    title: "Kurtarma Sistemi"
+    order: 5
+    counter_check: { section_id: "V", expected_total: 11, note: "Bu kısımdaki toplam 11 adet gereksinim." }
+    requirements:
+      - id: V.i
+        label: "ÖTR-KTR kurtarma sistemi farkları"
+        full_text: "ÖTR-KTR kurtarma sistemi farkları, değişiklik gerekçeleri, uçuş performansı etkisi."
+        points: 10
+        keywords: ["ötr", "ktr", "kurtarma", "fark", "gerekçe", "gerekce", "uçuş performansı"]
+        required_evidence_types: [text]
+      - id: V.ii
+        label: "Nihai kurtarma mimarisi; bağımsız görev yükü paraşütü; açılma sıralaması"
+        full_text: "Nihai kurtarma mimarisi; görev yükü, roket ve bileşenler; bağlantı yapısı; açılma sıralaması; görev yükünün bağımsız farklı paraşütle kurtarılması."
+        points: 10
+        keywords: ["kurtarma mimarisi", "paraşüt", "parasut", "açılma sıralaması", "acilma siralamasi", "bağlantı", "baglanti", "görev yükü"]
+        required_evidence_types: [text, figure]
+        hard_constraints: ["independent_payload_recovery"]
+      - id: V.iii
+        label: "Paraşüt geometri/malzeme/renk/tasarım parametreleri"
+        full_text: "Her paraşüt ve alt bileşen için geometri, malzeme, renk, tasarım parametreleri."
+        points: 5
+        keywords: ["geometri", "malzeme", "renk", "tasarım parametre", "tasarim parametre", "çap", "cap", "alan"]
+        required_evidence_types: [text, table, figure]
+      - id: V.iv
+        label: "Paraşüt seçim optimizasyonu (metodoloji, kısıt, alternatif)"
+        full_text: "Paraşüt ve alt bileşen seçim optimizasyonu; metodoloji, girdiler, kısıtlar, alternatifler, nihai seçim."
+        points: 15
+        keywords: ["optimizasyon", "metodoloji", "girdi", "kısıt", "kisit", "alternatif", "nihai seçim", "eniyileme"]
+        required_evidence_types: [text, table, calculation]
+      - id: V.v
+        label: "Nihai iniş hızı hesapları; denklemler"
+        full_text: "Her kurtarılacak bileşen için nihai iniş hızı hesapları; denklemler ve şartname uyumu."
+        points: 10
+        keywords: ["iniş hızı", "inis hizi", "m/s", "denklem", "hesap", "terminal", "şartname"]
+        required_evidence_types: [equation, calculation, text]
+        hard_constraints: ["descent_velocity_calc"]
+      - id: V.vi
+        label: "Açılma anındaki yükler; güvenlik katsayısı; malzeme doğrulama"
+        full_text: "Açılma anındaki yükler; paraşüt/bileşen etkileri; denklemler; güvenlik katsayısı; malzeme/boyut doğrulama."
+        points: 10
+        keywords: ["açılma yükü", "acilma yuku", "kuvvet", "güvenlik katsayısı", "guvenlik katsayisi", "denklem", "malzeme"]
+        required_evidence_types: [equation, calculation, text]
+        hard_constraints: ["opening_loads_calc"]
+      - id: V.vii
+        label: "Mekanik/elektrik bağlantılar; paketleme; UKB tetikleme; montaj"
+        full_text: "Mekanik/elektrik/elektronik bağlantılar; yerleşim; paketleme; kütle merkezi; kablolama; UKB tetikleme; montaj."
+        points: 5
+        keywords: ["bağlantı", "baglanti", "paketleme", "kablolama", "ukb", "tetikleme", "montaj", "yerleşim"]
+        required_evidence_types: [text, figure]
+      - id: V.viii
+        label: "ÖTR ayırma getiri-götürü özeti ve KTR eniyilemesi"
+        full_text: "ÖTR ayırma sistemi getiri-götürü özeti ve KTR eniyilemesi."
+        points: 15
+        keywords: ["ötr", "ayırma", "ayirma", "getiri-götürü", "getiri goturu", "eniyileme", "optimizasyon"]
+        required_evidence_types: [text, table]
+      - id: V.ix
+        label: "Konum bilgisinin yer istasyonuna kesintisiz iletimi"
+        full_text: "Görev yükü ve roket bileşenleri konum bilgisinin yer istasyonuna kesintisiz iletilmesi; veri mimarisi."
+        points: 5
+        keywords: ["konum", "yer istasyonu", "kesintisiz", "telemetri", "veri mimarisi"]
+        required_evidence_types: [text, figure]
+      - id: V.x
+        label: "Sıkı geçme yok; shear pin; ÖTR getiri-götürü; KTR optimizasyon"
+        full_text: "Sıkı geçmeli parça kullanılmaması; shear pin kullanımı; ÖTR getiri-götürü özeti; KTR optimizasyon."
+        points: 15
+        keywords: ["sıkı geçme", "siki gecme", "shear pin", "shearpin", "ötr", "getiri-götürü", "optimizasyon"]
+        required_evidence_types: [text, table]
+        hard_constraints: ["no_tight_fit_shear_pin"]
+      - id: V.xi
+        label: "Ayırma sistemi hesapları; shear-pin planı; yer testi; ≤30 sn video"
+        full_text: "Ayırma sistemi hesapları; shear-pin planı; kapalı hacimde prototip yer testi; en fazla 30 sn video kanıtı."
+        points: 20
+        keywords: ["ayırma hesabı", "ayirma hesabi", "shear pin", "yer testi", "kapalı hacim", "kapali hacim", "video", "30 sn", "basınç", "basinc"]
+        required_evidence_types: [equation, calculation, video, figure, text]
+        hard_constraints: ["shear_pin_separation_test"]
+
+  # ------------------------------------------------------------------- #
+  - id: VI
+    title: "Görev Yükü"
+    order: 6
+    counter_check: { section_id: "VI", expected_total: 8, note: "Bu kısımdaki toplam 8 adet gereksinim." }
+    requirements:
+      - id: VI.i
+        label: "ÖTR-KTR görev yükü tasarım farkları"
+        full_text: "ÖTR-KTR görev yükü tasarım farkları."
+        points: 10
+        keywords: ["ötr", "ktr", "görev yükü", "gorev yuku", "fark", "tasarım"]
+        required_evidence_types: [text]
+      - id: VI.ii
+        label: "Nihai kütle bütçesi; toplam ≥4.0 kg; optimizasyon"
+        full_text: "Nihai kütle bütçesi; toplam kütle minimum 4.0 kg; alt bileşenler; optimizasyon."
+        points: 10
+        keywords: ["kütle bütçesi", "kutle butcesi", "kg", "4.0", "4 kg", "alt bileşen", "optimizasyon"]
+        required_evidence_types: [text, table, calculation]
+        hard_constraints: ["payload_mass_min_4kg"]
+      - id: VI.iii
+        label: "Bilimsel görev fonksiyonları ve optimizasyon (puansız)"
+        full_text: "Bilimsel görev varsa fonksiyonlar ve optimizasyon."
+        points: null
+        is_unscored: true
+        is_required: false
+        keywords: ["bilimsel görev", "bilimsel gorev", "fonksiyon", "optimizasyon"]
+        required_evidence_types: [text]
+        rubric_notes: "Bilimsel görev yükü geliştiriliyorsa zorunlu/diskalifiye riski olarak ele alınır."
+      - id: VI.iv
+        label: "Bilimsel görev yükü apogee'de ayrılmalı; veri ≥5 Hz (puansız)"
+        full_text: "Bilimsel görev yükü apogee'de ayrılmalı; veri en az 5 Hz yer istasyonuna indirilmeli."
+        points: null
+        is_unscored: true
+        is_required: false
+        keywords: ["apogee", "ayrıl", "ayril", "5 hz", "veri", "yer istasyonu"]
+        required_evidence_types: [text]
+        hard_constraints: ["payload_sep_apogee_5hz"]
+      - id: VI.v
+        label: "Canlı/aşındırıcı/radyoaktif yok; saha riski kontrol (puansız)"
+        full_text: "Canlı organizma, aşındırıcı kimyasal, radyoaktif materyal yok; çevre/saha riski kontrol edilebilir."
+        points: null
+        is_unscored: true
+        is_required: true
+        keywords: ["canlı", "canli", "aşındırıcı", "asindirici", "radyoaktif", "çevre", "cevre", "saha riski"]
+        required_evidence_types: [text, written_confirmation]
+        hard_constraints: ["no_bio_corrosive_radioactive"]
+      - id: VI.vi
+        label: "Turuncu; buzzer 100 m; flaşlı ışık; ID/Ad/Tel; teknik çizim"
+        full_text: "Görev yükü turuncu; buzzer 100 m duyulabilir; flaşlı ışık; Takım ID/Takım Adı/Telefon siyah büyük yazı; teknik çizim."
+        points: 10
+        keywords: ["turuncu", "buzzer", "100 m", "flaş", "flas", "ışık", "isik", "takım id", "takim id", "telefon"]
+        required_evidence_types: [text, figure]
+        hard_constraints: ["payload_orange_buzzer_flash_id"]
+      - id: VI.vii
+        label: "Görev yükü sıkışmasını önleyen tasarım ve optimizasyon"
+        full_text: "Görev yükünün gövdede aşağı hareketini/sıkışmasını önleyen tasarım ve optimizasyon."
+        points: 15
+        keywords: ["sıkışma", "sikisma", "aşağı hareket", "asagi hareket", "tasarım", "optimizasyon", "gövde"]
+        required_evidence_types: [text, figure]
+      - id: VI.viii
+        label: "3B teknik resim; exploded CAD; bileşen kullanımları"
+        full_text: "3B teknik resim; exploded CAD; bileşen kullanımları."
+        points: 10
+        keywords: ["3b", "teknik resim", "exploded", "cad", "bileşen", "bilesen"]
+        required_evidence_types: [cad, figure]
+
+  # ------------------------------------------------------------------- #
+  - id: VII
+    title: "Aerodinamik"
+    order: 7
+    counter_check: { section_id: "VII", expected_total: 6, note: "Bu kısımdaki toplam 6 adet gereksinim." }
+    requirements:
+      - id: VII.i
+        label: "ÖTR-KTR OpenRocket tasarım farkları"
+        full_text: "ÖTR OpenRocket tasarımı ile KTR güncel tasarım farkları; parametreler, gerekçeler, uçuş performansı."
+        points: 10
+        keywords: ["ötr", "openrocket", "fark", "parametre", "gerekçe", "uçuş performansı"]
+        required_evidence_types: [text, screenshot]
+      - id: VII.ii
+        label: "Yüzey pürüzlülüğü µm; malzeme işlemleri; Regular Paint 60 µm"
+        full_text: "OpenRocket component finish/yüzey pürüzlülüğü µm; gövde/burun/kanatçık malzeme işlemleri; gerekirse Regular Paint 60 µm güncellemesi. İspat yoksa eleme riski."
+        points: 15
+        keywords: ["pürüzlülük", "puruzluluk", "µm", "um", "regular paint", "60", "finish", "yüzey"]
+        required_evidence_types: [text, screenshot, written_confirmation]
+        elimination_risk: true
+        hard_constraints: ["surface_finish_proof"]
+      - id: VII.iii
+        label: "Dış çap sabit; kapak-gövde boşluğu ≤0.1 mm; teknik çizim"
+        full_text: "Uçuş ekseni boyunca dış çap değişmemeli; kapak-gövde boşluğu ≤0.1 mm; teknik çizim."
+        points: 3
+        keywords: ["dış çap", "dis cap", "boşluk", "bosluk", "0.1 mm", "kapak", "teknik çizim"]
+        required_evidence_types: [text, figure]
+        hard_constraints: ["constant_outer_diameter"]
+      - id: VII.iv
+        label: "0.3 Mach stabilite 1.5-2.5; denklemler; OpenRocket görüntüsü"
+        full_text: "0.3 Mach stabilite 1.5-2.5 arasında; denklemler, OpenRocket ekran görüntüsü, optimizasyon."
+        points: 15
+        keywords: ["stabilite", "stability", "0.3 mach", "mach", "1.5", "2.5", "kalibre", "cal", "openrocket"]
+        required_evidence_types: [equation, calculation, screenshot, text]
+        hard_constraints: ["stability_0p3mach_1p5_2p5"]
+      - id: VII.v
+        label: "Gereksiz çıkıntı yok; teknik çizim ve teyit"
+        full_text: "Sensör/anten/kamera dışında gereksiz çıkıntı yok; teknik çizim ve teyit."
+        points: 3
+        keywords: ["çıkıntı", "cikinti", "sensör", "anten", "kamera", "teknik çizim", "teyit"]
+        required_evidence_types: [text, figure, written_confirmation]
+        hard_constraints: ["no_extra_protrusion"]
+      - id: VII.vi
+        label: "Rampadan çıkış hızı ≥15 m/s; denklemler; yazılı teyit"
+        full_text: "Rampadan çıkış hızı: A1/Lise için en az 15 m/s; denklemler, hesaplar, yazılı teyit."
+        points: 10
+        keywords: ["rampa", "çıkış hızı", "cikis hizi", "15 m/s", "m/s", "denklem", "hesap", "teyit"]
+        required_evidence_types: [equation, calculation, written_confirmation, text]
+        hard_constraints: ["rail_exit_speed_min_15ms"]
+
+  # ------------------------------------------------------------------- #
+  - id: VIII
+    title: "Yapısal"
+    order: 8
+    counter_check: { section_id: "VIII", expected_total: 20, note: "Bu kısımdaki toplam 20 adet gereksinim." }
+    requirements:
+      - id: VIII.i
+        label: "ÖTR-KTR yapısal tasarım farkları"
+        full_text: "ÖTR-KTR yapısal tasarım farkları ve uçuş performansı etkisi."
+        points: 10
+        keywords: ["ötr", "ktr", "yapısal", "yapisal", "fark", "uçuş performansı"]
+        required_evidence_types: [text]
+      - id: VIII.ii
+        label: "≥3 basınç dengeleme deliği (3.0-4.5 mm); teknik çizim"
+        full_text: "Basınç dengeleme için 3.0-4.5 mm çapında en az 3 delik; ön/orta/arka bölgeler; teknik çizim."
+        points: 3
+        keywords: ["basınç", "basinc", "delik", "3 delik", "3.0", "4.5 mm", "dengeleme", "ön orta arka"]
+        required_evidence_types: [text, figure]
+        hard_constraints: ["min_3_pressure_holes"]
+      - id: VIII.iii
+        label: "Uçuş/taşıma/rampa yüklerine dayanım; optimizasyon"
+        full_text: "Uçuş, taşıma ve rampaya yerleştirme yüklerine dayanım; optimizasyon."
+        points: 15
+        keywords: ["yük", "yuk", "dayanım", "dayanim", "uçuş", "taşıma", "tasima", "rampa", "optimizasyon"]
+        required_evidence_types: [text, calculation, table]
+      - id: VIII.iv
+        label: "Aerodinamik yüzeylerde PVC/kraft/PLA yok"
+        full_text: "Aerodinamik yüzeylerde PVC, kraft/sıkıştırılmış kâğıt veya PLA kullanılmamalı."
+        points: 3
+        keywords: ["pvc", "kraft", "kâğıt", "kagit", "pla", "malzeme", "aerodinamik yüzey"]
+        required_evidence_types: [text, written_confirmation]
+        hard_constraints: ["no_pvc_kraft_pla"]
+      - id: VIII.v
+        label: "Gövde/kanatçık/burun yükleri; denklemler ve dayanım ispatı"
+        full_text: "Gövde/kanatçık/burun ve yapısal bağlantı yükleri; denklemler ve dayanım ispatı."
+        points: 10
+        keywords: ["gövde", "kanatçık", "kanatcik", "burun", "yük", "denklem", "dayanım"]
+        required_evidence_types: [equation, calculation, text]
+      - id: VIII.vi
+        label: "Kanatçık flutter dayanımı; denklemler ve hesaplar"
+        full_text: "Kanatçık flutter dayanımı; denklemler ve hesaplar."
+        points: 10
+        keywords: ["flutter", "kanatçık", "kanatcik", "denklem", "hesap", "hız"]
+        required_evidence_types: [equation, calculation, text]
+      - id: VIII.vii
+        label: "Kanatçık montaj stratejisi; CAD; kuvvet/moment; optimizasyon"
+        full_text: "Kanatçık montaj stratejisi; CAD; kuvvet/moment dayanımı; optimizasyon."
+        points: 15
+        keywords: ["kanatçık montaj", "kanatcik montaj", "cad", "kuvvet", "moment", "optimizasyon"]
+        required_evidence_types: [cad, figure, calculation, text]
+      - id: VIII.viii
+        label: "Burun omuzluğu / gövde dış çap oranı ≥1.5; teknik çizim"
+        full_text: "Burun omuzluğu ve entegrasyon gövdesi giriş kısmı / gövde dış çapı ≥ 1.5; teknik çizim."
+        points: 3
+        keywords: ["burun omuzluğu", "burun omuzlugu", "omuzluk", "oran", "1.5", "gövde dış çap"]
+        required_evidence_types: [text, figure]
+        hard_constraints: ["nose_shoulder_ratio_min_1_5"]
+      - id: VIII.ix
+        label: "≥2 ray butonu; güçlendirilmiş bölge; sökülme önlemi; çizim"
+        full_text: "En az iki fırlatma kılavuz ray butonu; güçlendirilmiş bölgelere montaj; sökülme önlemleri; çizim."
+        points: 5
+        keywords: ["ray butonu", "kılavuz", "kilavuz", "buton", "güçlendir", "guclendir", "sökülme", "sokulme"]
+        required_evidence_types: [text, figure]
+        hard_constraints: ["two_rail_buttons"]
+      - id: VIII.x
+        label: "Ağırlık merkezi iki ray butonu arasında; teknik çizim"
+        full_text: "Ağırlık merkezi iki ray butonu arasında; teknik çizim."
+        points: 1
+        keywords: ["ağırlık merkezi", "agirlik merkezi", "cg", "ray butonu", "arasında"]
+        required_evidence_types: [text, figure]
+        hard_constraints: ["cg_between_rail_buttons"]
+      - id: VIII.xi
+        label: "Anahtarlar nozuldan ≤2.5 m; teknik çizim"
+        full_text: "UKB ve görev yükü anahtarları nozuldan en fazla 2.5 m mesafede; teknik çizim."
+        points: 1
+        keywords: ["anahtar", "nozul", "2.5 m", "mesafe", "ukb", "görev yükü"]
+        required_evidence_types: [text, figure]
+        hard_constraints: ["switches_within_2_5m_nozzle"]
+      - id: VIII.xii
+        label: "Anahtar için vida/kapak gerekmemeli; görsel ve çizim"
+        full_text: "Anahtar aktifleştirmek için vida/kapak işlemi gerekmemeli; görsel ve çizim."
+        points: 1
+        keywords: ["anahtar", "vida", "kapak", "aktifleştir", "aktiflestir", "görsel"]
+        required_evidence_types: [text, figure]
+        hard_constraints: ["switch_no_tool"]
+      - id: VIII.xiii
+        label: "Gövde/burun et kalınlığı mm; dayanım ispatı; teknik resim"
+        full_text: "Gövde ve burun et kalınlığı mm; dayanım ispatı; teknik resim."
+        points: 10
+        keywords: ["et kalınlığı", "et kalinligi", "mm", "gövde", "burun", "dayanım", "teknik resim"]
+        required_evidence_types: [text, figure, calculation]
+      - id: VIII.xiv
+        label: "Ayırma sistemi entegrasyonu; aşama/sorumlu; maks 2 kişi"
+        full_text: "Ayırma sistemi entegrasyonu; hangi aşama/kimler/güvenlik; motor öncesi son entegrasyon; maksimum iki kişi."
+        points: 10
+        keywords: ["ayırma", "ayirma", "entegrasyon", "aşama", "asama", "sorumlu", "iki kişi", "güvenlik"]
+        required_evidence_types: [text]
+      - id: VIII.xv
+        label: "Burun/gövde üretim metotları; teknik resimler"
+        full_text: "Burun/gövde üretim metotları; teknik resimler; hazır alım üretim yöntemi."
+        points: 10
+        keywords: ["üretim", "uretim", "metot", "burun", "gövde", "teknik resim", "hazır alım"]
+        required_evidence_types: [text, figure]
+      - id: VIII.xvi
+        label: "İç yapısalların üretim metotları; teknik resimler"
+        full_text: "İç yapısalların üretim metotları; teknik resimler/hazır alım bilgisi."
+        points: 10
+        keywords: ["iç yapısal", "ic yapisal", "üretim", "metot", "teknik resim", "hazır alım"]
+        required_evidence_types: [text, figure]
+      - id: VIII.xvii
+        label: "Roket montaj stratejisi; CAD; minimum efor/zaman; optimizasyon"
+        full_text: "Roket montaj stratejisi; CAD; minimum efor/zaman; optimizasyon."
+        points: 15
+        keywords: ["montaj stratejisi", "cad", "efor", "zaman", "optimizasyon"]
+        required_evidence_types: [cad, figure, text]
+      - id: VIII.xviii
+        label: "Motor montajı en son; tedbirler ve sorumlular"
+        full_text: "Motor montajı tüm montaj tamamlandıktan sonra en son; tedbirler ve sorumlular."
+        points: 10
+        keywords: ["motor montaj", "en son", "tedbir", "sorumlu", "güvenlik"]
+        required_evidence_types: [text]
+        hard_constraints: ["motor_last_assembly"]
+      - id: VIII.xix
+        label: "Entegrasyon cıvataları; boyut ve malzeme; görsel teyit"
+        full_text: "Entegrasyon cıvataları; boyut ve malzeme bilgisi; görsel teyit."
+        points: 3
+        keywords: ["cıvata", "civata", "boyut", "malzeme", "entegrasyon", "görsel"]
+        required_evidence_types: [text, figure]
+      - id: VIII.xx
+        label: "Motor montaj yapısalları motor ölçü/toleranslarına uygun"
+        full_text: "Motor montaj yapısalları motor ölçü/toleranslarına uygun; ölçü ve toleranslar yazı/çizimle teyit."
+        points: 3
+        keywords: ["motor", "ölçü", "olcu", "tolerans", "montaj", "yazı çizim"]
+        required_evidence_types: [text, figure]
+
+  # ------------------------------------------------------------------- #
+  - id: IX
+    title: "Uçuş Kontrol Bilgisayarı (UKB)"
+    order: 9
+    counter_check: { section_id: "IX", expected_total: 32, note: "Bu kısımdaki toplam 32 adet gereksinim." }
+    requirements:
+      - id: IX.i
+        label: "ÖTR-KTR UKB mimarisi farkları"
+        full_text: "ÖTR-KTR UKB mimarisi farkları."
+        points: 10
+        keywords: ["ötr", "ktr", "ukb", "mimari", "fark"]
+        required_evidence_types: [text, figure]
+      - id: IX.ii
+        label: "Ana ve yedek iki farklı UKB"
+        full_text: "Ana ve yedek iki farklı UKB kullanılmalı."
+        points: 3
+        keywords: ["ana ukb", "yedek ukb", "iki farklı", "iki farkli", "ukb"]
+        required_evidence_types: [text, figure]
+        hard_constraints: ["dual_different_ukb"]
+      - id: IX.iii
+        label: "Ana UKB ticari Sky Logic V2"
+        full_text: "Ana UKB zorunlu ticari Sky Logic V2 olmalı."
+        points: 1
+        keywords: ["sky logic", "skylogic", "v2", "ana ukb", "ticari"]
+        required_evidence_types: [text]
+        hard_constraints: ["main_ukb_skylogic_v2"]
+      - id: IX.iv
+        label: "Yedek UKB opsiyonel ticari/özgün; getiri-götürü"
+        full_text: "A1 yedek UKB opsiyonel ticari veya özgün UKB olmalı; getiri-götürü özeti."
+        points: 1
+        keywords: ["yedek ukb", "opsiyonel", "özgün", "ozgun", "ticari", "getiri-götürü"]
+        required_evidence_types: [text]
+        hard_constraints: ["backup_ukb_optional"]
+      - id: IX.v
+        label: "Rampadan uçuş sonuna kesintisiz telemetri; şema"
+        full_text: "Rampadan uçuş sonuna kadar telemetriyle kesintisiz haberleşme; mimari/şema."
+        points: 5
+        keywords: ["telemetri", "kesintisiz", "haberleşme", "haberlesme", "rampa", "şema", "sema"]
+        required_evidence_types: [text, figure]
+      - id: IX.vi
+        label: "Özgün UKB optimizasyon (puansız)"
+        full_text: "Özgün UKB optimizasyon."
+        points: null
+        is_unscored: true
+        keywords: ["özgün ukb", "ozgun ukb", "optimizasyon"]
+        required_evidence_types: [text]
+      - id: IX.vii
+        label: "Özgün UKB algoritması özgün; ekip/yetkinlik/süreç (puansız)"
+        full_text: "Özgün UKB algoritması özgün olmalı; ekip/yetkinlik/süreç."
+        points: null
+        is_unscored: true
+        keywords: ["özgün", "ozgun", "algoritma", "ekip", "yetkinlik", "süreç", "surec"]
+        required_evidence_types: [text]
+      - id: IX.viii
+        label: "Özgün UKB algoritmasının nihai hali (puansız)"
+        full_text: "Özgün UKB algoritmasının nihai hali."
+        points: null
+        is_unscored: true
+        keywords: ["özgün", "ozgun", "algoritma", "nihai"]
+        required_evidence_types: [text, figure]
+      - id: IX.ix
+        label: "Özgün/opsiyonel UKB ile zorunlu UKB bağımsız çalışmalı"
+        full_text: "Özgün/opsiyonel UKB ile zorunlu ticari UKB bağımsız çalışmalı."
+        points: 3
+        keywords: ["bağımsız", "bagimsiz", "ukb", "zorunlu", "opsiyonel"]
+        required_evidence_types: [text, figure]
+        hard_constraints: ["ukb_independent_operation"]
+      - id: IX.x
+        label: "Her UKB kendi işlemci/sensör/güç/kablolama yapısı"
+        full_text: "Her UKB kendi işlemci/sensör/güç/kablolama yapısına sahip olmalı."
+        points: 3
+        keywords: ["işlemci", "islemci", "sensör", "sensor", "güç", "guc", "kablolama", "ukb"]
+        required_evidence_types: [text, figure]
+      - id: IX.xi
+        label: "UKB'ler ayrılma eyleyicisine ortak hatlarla bağlı; enerji aktarımı engelli"
+        full_text: "UKB'ler ayrılma eyleyicisine ortak iletişim/enerji hatlarıyla bağlanmalı; UKB'ler arası enerji aktarımı engellenmeli."
+        points: 5
+        keywords: ["ayrılma eyleyici", "eyleyici", "ortak hat", "enerji aktarımı", "engel", "ukb"]
+        required_evidence_types: [text, figure]
+      - id: IX.xii
+        label: "Bir UKB bozulsa diğeri kurtarmayı tamamlamalı; risk/yedekleme analizi"
+        full_text: "UKB'lerden biri bozulsa diğeri kurtarma işlevlerini eksiksiz yerine getirmeli; risk/yedekleme analizi."
+        points: 5
+        keywords: ["bozul", "yedekleme", "risk analizi", "kurtarma", "ukb", "redundans"]
+        required_evidence_types: [text, table]
+      - id: IX.xiii
+        label: "Özgün UKB algoritmasında ≥2 farklı sensör tipi (puansız)"
+        full_text: "Özgün UKB algoritmasında en az 2 farklı sensör tipi."
+        points: null
+        is_unscored: true
+        keywords: ["sensör tipi", "sensor tipi", "2 farklı", "ivme", "barometre", "gyro"]
+        required_evidence_types: [text]
+      - id: IX.xiv
+        label: "Özgün UKB algoritmasında ≥3 farklı sensör verisi (puansız)"
+        full_text: "Özgün UKB algoritmasında en az 3 farklı sensör verisi."
+        points: null
+        is_unscored: true
+        keywords: ["sensör verisi", "sensor verisi", "3 farklı", "ivme", "basınç", "irtifa"]
+        required_evidence_types: [text]
+      - id: IX.xv
+        label: "Farklı UKB'lere bağlı sensörler aynı olabilir; ortaklama anlatılmalı"
+        full_text: "Farklı UKB'lere bağlanan sensörler aynı olabilir; bağlantı/ortaklama anlatılmalı."
+        points: 1
+        keywords: ["sensör", "sensor", "ortak", "bağlantı", "baglanti", "ukb"]
+        required_evidence_types: [text, figure]
+      - id: IX.xvi
+        label: "Kurtarma tetiklemesi için ≥2 bağımsız kriter; GPS/sayaç olmamalı (puansız)"
+        full_text: "Kurtarma tetiklemesi için en az 2 bağımsız kriter; GPS/sayaç olmamalı."
+        points: null
+        is_unscored: true
+        keywords: ["tetikleme", "bağımsız kriter", "bagimsiz kriter", "gps", "sayaç", "sayac", "apogee"]
+        required_evidence_types: [text]
+        hard_constraints: ["two_independent_recovery_criteria"]
+      - id: IX.xvii
+        label: "Sensör verileri filtrelenerek kullanılmalı (puansız)"
+        full_text: "Sensör verileri filtrelenerek kullanılmalı."
+        points: null
+        is_unscored: true
+        keywords: ["filtre", "kalman", "alçak geçiren", "alcak geciren", "sensör"]
+        required_evidence_types: [text]
+      - id: IX.xviii
+        label: "Özgün UKB haberleşme veya ayrı haberleşme sistemi (puansız)"
+        full_text: "Özgün UKB haberleşme özelliği veya ayrı haberleşme sistemi."
+        points: null
+        is_unscored: true
+        keywords: ["haberleşme", "haberlesme", "özgün ukb", "telemetri"]
+        required_evidence_types: [text, figure]
+      - id: IX.xix
+        label: "Dijital olmayan sistemler için ara elektronik bileşen"
+        full_text: "Dijital sinyal kullanmayan sistemler için ara elektronik bileşen; sadece UKB sinyallerini değerlendirir."
+        points: 1
+        keywords: ["dijital sinyal", "ara elektronik", "bileşen", "ukb sinyal"]
+        required_evidence_types: [text, figure]
+      - id: IX.xx
+        label: "UKB'ler arasında elektriksel/kablosuz bağlantı olmamalı"
+        full_text: "UKB'ler arasında elektriksel veya kablosuz bağlantı olmamalı."
+        points: 3
+        keywords: ["ukb", "elektriksel", "kablosuz", "bağlantı yok", "izole", "bağımsız"]
+        required_evidence_types: [text, written_confirmation]
+        hard_constraints: ["no_ukb_interconnect"]
+      - id: IX.xxi
+        label: "Kurtarma istemsiz aktifleşmemeli; risk analizi"
+        full_text: "Kurtarma sistemi istemsiz/kontrolsüz aktifleşmemeli; risk analizi."
+        points: 5
+        keywords: ["istemsiz", "kontrolsüz", "kontrolsuz", "aktif", "risk analizi", "kurtarma"]
+        required_evidence_types: [text, table]
+      - id: IX.xxii
+        label: "Sürekli veri alan yer istasyonu"
+        full_text: "Roket ve görev yükünden sürekli veri alan yer istasyonu olmalı."
+        points: 5
+        keywords: ["yer istasyonu", "sürekli veri", "surekli veri", "telemetri", "roket görev yükü"]
+        required_evidence_types: [text, figure]
+        hard_constraints: ["ground_station_continuous"]
+      - id: IX.xxiii
+        label: "Anten seçimi optimizasyonu; ÖTR getiri-götürü"
+        full_text: "Alıcı-verici anten seçimi için optimizasyon; ÖTR getiri-götürü özeti."
+        points: 10
+        keywords: ["anten", "alıcı verici", "alici verici", "optimizasyon", "ötr", "getiri-götürü", "kazanç"]
+        required_evidence_types: [text, table]
+      - id: IX.xxiv
+        label: "RF güç ve link bant genişliği bütçesi; ÖTR/KTR değişim"
+        full_text: "RF modül gücü ve link bant genişliği bütçesi; ÖTR/KTR değişim gerekçeleri."
+        points: 5
+        keywords: ["rf", "güç", "guc", "bant genişliği", "bant genisligi", "link bütçesi", "dbm"]
+        required_evidence_types: [text, table, calculation]
+      - id: IX.xxv
+        label: "Aviyonik titreşim/basınç/şok seçimi; ≥%20 tolerans"
+        full_text: "Aviyonik/sensör titreşim, basınç, şok etkilerine göre seçilmeli; en az %20 tolerans."
+        points: 5
+        keywords: ["titreşim", "titresim", "basınç", "basinc", "şok", "sok", "tolerans", "%20", "aviyonik"]
+        required_evidence_types: [text, table]
+        hard_constraints: ["sensor_vibration_tolerance_20pct"]
+      - id: IX.xxvi
+        label: "Güç devrelerinde mekanik key switch"
+        full_text: "Güç devrelerinde mekanik key switch kullanılmalı."
+        points: 1
+        keywords: ["key switch", "anahtar", "mekanik", "güç devresi", "guc devresi"]
+        required_evidence_types: [text, figure]
+        hard_constraints: ["key_switch_required"]
+      - id: IX.xxvii
+        label: "Anahtar kapalıyken hiçbir sisteme güç gitmemeli"
+        full_text: "Anahtar kapalıyken güç elemanı hiçbir sisteme güç aktarmamalı."
+        points: 1
+        keywords: ["anahtar kapalı", "anahtar kapali", "güç", "guc", "aktarmamalı", "kesik"]
+        required_evidence_types: [text]
+        hard_constraints: ["switch_off_no_power"]
+      - id: IX.xxviii
+        label: "UKB enerjilendiğinde başka sistem istemsiz aktifleşmemeli"
+        full_text: "UKB enerjilendiğinde başka sistem istemsiz aktifleşmemeli."
+        points: 1
+        keywords: ["ukb", "enerji", "istemsiz", "aktifleş", "aktiflest"]
+        required_evidence_types: [text]
+      - id: IX.xxix
+        label: "Anahtar üzerinde ışık/sesli uyarı; gömülü tasarım"
+        full_text: "Anahtar üzerinde ışık/sesli uyarı; gövdeye gömülü tasarım."
+        points: 1
+        keywords: ["anahtar", "ışık", "isik", "sesli uyarı", "gömülü", "gomulu"]
+        required_evidence_types: [text, figure]
+        hard_constraints: ["arming_light_buzzer"]
+      - id: IX.xxx
+        label: "İp/şönt/tornavida ile UKB'ye enerji verilmemeli"
+        full_text: "İp, şönt, tornavida vb. ile UKB'ye enerji verilmemeli."
+        points: 1
+        keywords: ["ip", "şönt", "sont", "tornavida", "enerji", "ukb"]
+        required_evidence_types: [text, written_confirmation]
+        hard_constraints: ["no_external_arming"]
+      - id: IX.xxxi
+        label: "Li-Po kullanılıyorsa Li-Po Safe Bag"
+        full_text: "Li-Po kullanılıyorsa Li-Po Safe Bag kullanılmalı."
+        points: 1
+        keywords: ["li-po", "lipo", "safe bag", "safebag", "batarya", "pil"]
+        required_evidence_types: [text, written_confirmation]
+        hard_constraints: ["lipo_safe_bag"]
+      - id: IX.xxxii
+        label: "Özgün UKB prototip mimari ve test videoları (puansız)"
+        full_text: "Özgün UKB prototip mimari ve test videoları: algoritma testi, haberleşme testi, sensör/filtreleme testi."
+        points: null
+        is_unscored: true
+        keywords: ["prototip", "test video", "algoritma testi", "haberleşme testi", "sensör testi", "filtreleme"]
+        required_evidence_types: [video, figure, text]
+
+  # ------------------------------------------------------------------- #
+  - id: X
+    title: "Ekler"
+    order: 10
+    notes: "Ekler puanı manifest attachments üzerinden de takip edilir. Dosya adı kuralları kritik."
+    requirements:
+      - id: X.i
+        label: "Kontrol Listesi (EK-12 şablonu)"
+        full_text: "Kontrol Listesi EK-12 şablonuna uygun doldurulmalı."
+        points: 15
+        keywords: ["kontrol listesi", "ek-12", "ek 12", "checklist"]
+        required_evidence_types: [file_attachment, table]
+      - id: X.ii
+        label: "Kütle Bütçesi (.xlsx; OpenRocket ile eşleşmeli)"
+        full_text: "Kütle Bütçesi yayınlanan şablon formatında, OpenRocket ile eşleşmeli. Dosya adı: hedefirtifa_kategori_takimadi_takimID_kutlebutcesi.xlsx"
+        points: 20
+        keywords: ["kütle bütçesi", "kutle butcesi", "xlsx", "openrocket", "kutlebutcesi"]
+        required_evidence_types: [file_attachment, table]
+      - id: X.iii
+        label: "OpenRocket Tasarım Bilgi Çıktısı (PDF)"
+        full_text: "OpenRocket File > Print Design Info, tüm seçenekler işaretli, PDF. Dosya adı: hedefirtifa_kategori_takimadi_takimID_tasarimciktisi.pdf"
+        points: 10
+        keywords: ["openrocket", "print design info", "tasarım çıktısı", "tasarimciktisi", "pdf"]
+        required_evidence_types: [file_attachment, screenshot]
+
+  # ------------------------------------------------------------------- #
+  - id: XI
+    title: "Teşekkür"
+    order: 11
+    notes: "Puansız."
+    requirements:
+      - id: XI.i
+        label: "Sponsorlar/finansman ve yardım edenler"
+        full_text: "Sponsorlar/finansman ve yardım eden kişiler/kuruluşlar kısa ve öz belirtilmeli."
+        points: null
+        is_unscored: true
+        keywords: ["sponsor", "finansman", "teşekkür", "tesekkur", "destek"]
+        required_evidence_types: [text]
+
+  # ------------------------------------------------------------------- #
+  - id: XII
+    title: "Referanslar"
+    order: 12
+    requirements:
+      - id: XII.i
+        label: "Numaralı referanslar; köşeli atıflar [1],[4,5],[6-8]; standart stil"
+        full_text: "Referanslar rapor sonunda numaralandırılmalı. Metin içi atıflar köşeli numara ile olmalı: [1], [4,5], [6-8]. Atıflar numara sırasıyla ilerlemeli. Standart yayın referans stili; web kaynakları uygun biçimde."
+        points: 10
+        keywords: ["referans", "kaynak", "atıf", "atif", "[1]", "doi", "url", "ieee"]
+        required_evidence_types: [reference, text]
+        rubric_notes: "Metin içi köşeli atıf ve numaralı kaynak listesi aranır."

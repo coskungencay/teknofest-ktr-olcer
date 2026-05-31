@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KTR Ölçer Raporu — {{ source_name }}</title>
+<style>
+  :root {
+    --bg:#0f172a; --card:#1e293b; --muted:#94a3b8; --text:#e2e8f0;
+    --green:#22c55e; --yellow:#eab308; --red:#ef4444; --gray:#64748b; --accent:#38bdf8;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+         background:var(--bg); color:var(--text); line-height:1.5; }
+  .wrap { max-width:1080px; margin:0 auto; padding:24px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  .disclaimer { background:#422006; color:#fde68a; border:1px solid #a16207;
+                padding:10px 14px; border-radius:8px; font-size:.9rem; margin:12px 0 20px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-bottom:24px; }
+  .card { background:var(--card); border-radius:12px; padding:16px; }
+  .card .label { color:var(--muted); font-size:.8rem; text-transform:uppercase; letter-spacing:.04em; }
+  .card .value { font-size:1.8rem; font-weight:700; margin-top:4px; }
+  .bar { height:10px; border-radius:5px; background:#334155; overflow:hidden; margin-top:8px; }
+  .bar > span { display:block; height:100%; background:var(--accent); }
+  table { width:100%; border-collapse:collapse; margin:8px 0 20px; font-size:.92rem; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid #334155; vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:.78rem; font-weight:600; }
+  .full { background:rgba(34,197,94,.18); color:var(--green); }
+  .partial, .weak { background:rgba(234,179,8,.18); color:var(--yellow); }
+  .missing, .not_applicable { background:rgba(100,116,139,.22); color:#cbd5e1; }
+  .critical_risk { background:rgba(239,68,68,.2); color:var(--red); }
+  details { background:var(--card); border-radius:10px; margin-bottom:10px; padding:4px 14px; }
+  summary { cursor:pointer; padding:10px 0; font-weight:600; display:flex; justify-content:space-between; gap:12px; }
+  summary::-webkit-details-marker { display:none; }
+  .req { border-left:3px solid #334155; padding:8px 12px; margin:10px 0; }
+  .req.critical_risk { border-color:var(--red); }
+  .req.full { border-color:var(--green); }
+  .req.partial, .req.weak { border-color:var(--yellow); }
+  .req h4 { margin:0 0 6px; font-size:1rem; }
+  .req .meta { color:var(--muted); font-size:.82rem; margin-bottom:6px; }
+  .req ul { margin:4px 0; padding-left:18px; }
+  .ev { color:#7dd3fc; font-size:.85rem; }
+  .sec-head-right { color:var(--muted); font-weight:500; font-size:.9rem; }
+  h2 { border-bottom:1px solid #334155; padding-bottom:6px; margin-top:32px; }
+  footer { color:var(--muted); font-size:.8rem; margin-top:40px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>KTR Ölçer Ön Değerlendirme Raporu</h1>
+  <div class="disclaimer">{{ disclaimer }}</div>
+
+  <div class="cards">
+    <div class="card"><div class="label">Tahmini Puan</div>
+      <div class="value">{{ summary.estimated_points|round(1) }} / {{ summary.max_points|round(1) }}</div>
+      <div class="bar"><span style="width:{{ summary.percentage }}%"></span></div>
+      <div class="label" style="margin-top:6px">%{{ summary.percentage }}</div>
+    </div>
+    <div class="card"><div class="label">Güven</div><div class="value">{{ (summary.confidence*100)|round|int }}%</div></div>
+    <div class="card"><div class="label">Kritik Risk</div><div class="value" style="color:var(--red)">{{ summary.critical_risk_count }}</div></div>
+    <div class="card"><div class="label">Boş/Eksik</div><div class="value">{{ summary.missing_answer_count }}</div></div>
+    <div class="card"><div class="label">Placeholder</div><div class="value">{{ summary.placeholder_count }}</div></div>
+    <div class="card"><div class="label">Kategori</div><div class="value">{{ summary.category_detected }}</div></div>
+  </div>
+
+  {% if executive_summary %}<p>{{ executive_summary }}</p>{% endif %}
+
+  <h2>En Kritik Riskler</h2>
+  {% if critical_risks %}
+  <table>
+    <tr><th>#</th><th>Madde</th><th>Risk</th><th>Aksiyon</th></tr>
+    {% for r in critical_risks %}
+    <tr><td>{{ loop.index }}</td><td>{{ r.requirement_id }}</td><td>{{ r.message }}</td><td>{{ r.action }}</td></tr>
+    {% endfor %}
+  </table>
+  {% else %}<p>Kritik risk tespit edilmedi.</p>{% endif %}
+
+  <h2>Hızlı Puan Artıracak Aksiyonlar</h2>
+  {% if quick_wins %}<ol>{% for q in quick_wins %}<li>{{ q }}</li>{% endfor %}</ol>{% else %}<p>—</p>{% endif %}
+
+  <h2>Bölüm Bazlı Puan</h2>
+  <table>
+    <tr><th>Bölüm</th><th>Tahmini</th><th>Maks</th><th>Oran</th></tr>
+    {% for s in sections %}
+    <tr><td>{{ s.section_id }} — {{ s.title }}</td><td>{{ s.estimated_points|round(1) }}</td>
+        <td>{{ s.max_points|round(1) }}</td><td>%{{ s.percentage }}</td></tr>
+    {% endfor %}
+  </table>
+
+  <h2>Madde Bazlı Detay</h2>
+  {% for s in sections %}
+  <details>
+    <summary><span>{{ s.section_id }} — {{ s.title }}</span>
+      <span class="sec-head-right">{{ s.estimated_points|round(1) }} / {{ s.max_points|round(1) }} (%{{ s.percentage }})</span>
+    </summary>
+    {% for r in s.requirements %}
+    <div class="req {{ r.status.value }}">
+      <h4>{{ r.requirement_id }} — {{ r.label }}
+        <span class="pill {{ r.status.value }}">{{ r.status.value }}</span></h4>
+      <div class="meta">Tahmini: {{ r.estimated_points|round(1) }} / {{ r.max_points|round(1) }}
+        {% if r.is_unscored %}(puansız){% endif %} | Güven: {{ "%.2f"|format(r.confidence) }}
+        | Kaynak: {{ r.scored_by }}</div>
+      {% if r.evidence_snippets %}<div class="ev">Kanıt: {% for e in r.evidence_snippets %}“{{ e }}”{% if not loop.last %} · {% endif %}{% endfor %}</div>{% endif %}
+      {% if r.critical_risks %}<ul>{% for c in r.critical_risks %}<li style="color:var(--red)">⚠ {{ c }}</li>{% endfor %}</ul>{% endif %}
+      {% if r.missing_items %}<div class="meta">Eksikler:</div><ul>{% for m in r.missing_items %}<li>{{ m }}</li>{% endfor %}</ul>{% endif %}
+      {% if r.improvement_suggestions %}<div class="meta">Daha iyi nasıl yazılır:</div><ul>{% for i in r.improvement_suggestions %}<li>{{ i }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+    {% endfor %}
+  </details>
+  {% endfor %}
+
+  <h2>Dosya Adı ve Ek Kontrolleri</h2>
+  <p><strong>KTR dosya adı:</strong> {{ filename_checks.detected_filename }} —
+     {% if filename_checks.ktr_filename_valid %}<span class="pill full">geçerli</span>{% else %}<span class="pill critical_risk">sorunlu</span>{% endif %}</p>
+  {% if filename_checks.issues %}<ul>{% for i in filename_checks.issues %}<li>{{ i }}</li>{% endfor %}</ul>{% endif %}
+  <p><strong>Ekler:</strong>
+     Kontrol Listesi: {{ "✔" if attachments_checks.checklist_found else "✘" }} ·
+     Kütle Bütçesi: {{ "✔" if attachments_checks.mass_budget_found else "✘" }} ·
+     OpenRocket Çıktısı: {{ "✔" if attachments_checks.openrocket_output_found else "✘" }}</p>
+  {% if attachments_checks.issues %}<ul>{% for i in attachments_checks.issues %}<li>{{ i }}</li>{% endfor %}</ul>{% endif %}
+
+  <footer>
+    KTR Ölçer v{{ metadata.tool_version }} · Rubric: {{ metadata.rubric_version }} ·
+    Analiz: {{ metadata.analyzed_at }} · LLM: {{ "açık" if metadata.llm_used else "kapalı" }}
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,2554 @@
+{
+  "meta": {
+    "analysis_id": "demo_mock",
+    "filename": "ornek_ktr.docx",
+    "created_at": "2026-05-31T12:00:00",
+    "category": "A1",
+    "max_points": 551.0,
+    "rubric_version": "a1_ktr_2026",
+    "tool_version": "0.1.0",
+    "llm_used": false,
+    "disclaimer": "Bu araç, TEKNOFEST KTR şablonuna göre otomatik ön değerlendirme ve iyileştirme önerisi üretir. Resmi jüri değerlendirmesinin yerine geçmez."
+  },
+  "score": {
+    "earned": 290.5,
+    "max": 551.0,
+    "percent": 52.7,
+    "confidence": 76
+  },
+  "stats": {
+    "critical_risk_count": 2,
+    "missing_answer_count": 5,
+    "placeholder_count": 5
+  },
+  "sections": [
+    {
+      "code": "COVER",
+      "title": "Kapak ve Özet",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "info",
+      "requirement_count": 2,
+      "missing_count": 0,
+      "critical_count": 0
+    },
+    {
+      "code": "I",
+      "title": "Terimler",
+      "earned": 7.1,
+      "max": 10.0,
+      "percent": 71.0,
+      "status": "fair",
+      "requirement_count": 1,
+      "missing_count": 0,
+      "critical_count": 0
+    },
+    {
+      "code": "II",
+      "title": "Giriş",
+      "earned": 9.2,
+      "max": 10.0,
+      "percent": 92.0,
+      "status": "strong",
+      "requirement_count": 1,
+      "missing_count": 0,
+      "critical_count": 0
+    },
+    {
+      "code": "III",
+      "title": "Genel Hususlar",
+      "earned": 2.7,
+      "max": 7.0,
+      "percent": 38.6,
+      "status": "poor",
+      "requirement_count": 7,
+      "missing_count": 0,
+      "critical_count": 0
+    },
+    {
+      "code": "IV",
+      "title": "Operasyonel Konsept",
+      "earned": 11.1,
+      "max": 13.0,
+      "percent": 85.4,
+      "status": "strong",
+      "requirement_count": 2,
+      "missing_count": 0,
+      "critical_count": 0
+    },
+    {
+      "code": "V",
+      "title": "Kurtarma Sistemi",
+      "earned": 63.6,
+      "max": 120.0,
+      "percent": 53.0,
+      "status": "risky",
+      "requirement_count": 11,
+      "missing_count": 0,
+      "critical_count": 0
+    },
+    {
+      "code": "VI",
+      "title": "Görev Yükü",
+      "earned": 29.6,
+      "max": 55.0,
+      "percent": 53.8,
+      "status": "risky",
+      "requirement_count": 8,
+      "missing_count": 1,
+      "critical_count": 0
+    },
+    {
+      "code": "VII",
+      "title": "Aerodinamik",
+      "earned": 35.8,
+      "max": 56.0,
+      "percent": 63.9,
+      "status": "critical",
+      "requirement_count": 6,
+      "missing_count": 0,
+      "critical_count": 1
+    },
+    {
+      "code": "VIII",
+      "title": "Yapısal",
+      "earned": 79.3,
+      "max": 148.0,
+      "percent": 53.6,
+      "status": "risky",
+      "requirement_count": 20,
+      "missing_count": 0,
+      "critical_count": 0
+    },
+    {
+      "code": "IX",
+      "title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "earned": 18.9,
+      "max": 77.0,
+      "percent": 24.5,
+      "status": "poor",
+      "requirement_count": 32,
+      "missing_count": 4,
+      "critical_count": 0
+    },
+    {
+      "code": "X",
+      "title": "Ekler",
+      "earned": 25.3,
+      "max": 45.0,
+      "percent": 56.2,
+      "status": "risky",
+      "requirement_count": 3,
+      "missing_count": 0,
+      "critical_count": 0
+    },
+    {
+      "code": "XI",
+      "title": "Teşekkür",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "info",
+      "requirement_count": 1,
+      "missing_count": 0,
+      "critical_count": 0
+    },
+    {
+      "code": "XII",
+      "title": "Referanslar",
+      "earned": 7.9,
+      "max": 10.0,
+      "percent": 79.0,
+      "status": "fair",
+      "requirement_count": 1,
+      "missing_count": 0,
+      "critical_count": 0
+    }
+  ],
+  "requirements": [
+    {
+      "id": "COVER.i",
+      "section_code": "COVER",
+      "section_title": "Kapak ve Özet",
+      "title": "Yarışma kategorisi ve takım kimliği",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "weak",
+      "is_unscored": true,
+      "confidence": 0.6,
+      "risk_level": "info",
+      "finding": "Kapsam 91%, kanıt 100%, teknik 85%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Kategori: A1 Lise.",
+        "Takım: ASPAN Roket Takımı, Takım ID: T3K0001."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "COVER.ii",
+      "section_code": "COVER",
+      "section_title": "Kapak ve Özet",
+      "title": "Özet (tek paragraf, ≤1500 karakter, referanssız)",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "full",
+      "is_unscored": true,
+      "confidence": 0.9,
+      "risk_level": "info",
+      "finding": "Kapsam 100%, kanıt 100%, teknik 100%, şablon 90%, yazım 100%.",
+      "evidence": [
+        "Sistem mimarisi, kurtarma, aviyonik ve yapısal analizler özetlenmiştir.",
+        "Bu çalışmada A1 kategorisi için hedef irtifa 12000 ft (3658 m) olan bir roket tasarlanmıştır.",
+        "Temel sonuçlar stabilite ve iniş hızı hedeflerinin sağlandığını göstermektedir."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Şablon notu: Karakter sınırı 1500; referans [n] içermemeli.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "I.i",
+      "section_code": "I",
+      "section_title": "Terimler",
+      "title": "Sembol ve kısaltmalar birimleriyle tanımlanmalı",
+      "earned": 7.1,
+      "max": 10.0,
+      "percent": 71.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 50%, kanıt 50%, teknik 100%, şablon 90%, yazım 100%.",
+      "evidence": [
+        "h: irtifa (m), v: hız (m/s), m: kütle (kg), Cd: sürükleme katsayısı, Cp: basınç merkezi, CG: ağırlık merkezi, Mach: Mach sayısı, t: zaman (s), F: kuvvet (N), g: yerçekimi ivmesi (m/s^2)."
+      ],
+      "missing_evidence": [
+        "Beklenen tablo bulunamadı."
+      ],
+      "recommendation": "Tablo ekleyin ve cevapta açıkça referans verin. Şablon notu: En az ~10 terim/sembol beklenir; birim veya açıklama aranır.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "II.i",
+      "section_code": "II",
+      "section_title": "Giriş",
+      "title": "Ters üçgen giriş yapısı (genel konu → problem → çözüm → hipotez)",
+      "earned": 9.2,
+      "max": 10.0,
+      "percent": 92.0,
+      "status": "full",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "none",
+      "finding": "Kapsam 89%, kanıt 100%, teknik 85%, şablon 90%, yazım 100%.",
+      "evidence": [
+        "Roket tasarımı kapsamında görev tanımı, alt sistemler ve karşılaşılan problemler ele alınmıştır.",
+        "Çözüm yaklaşımı olarak çift paraşütlü kurtarma ve yedekli aviyonik seçilmiştir.",
+        "Hipotez: optimize edilmiş kanatçık geometrisi ile stabilite 1.5-2.5 aralığında tutulabilir."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Şablon notu: Karakter sınırı 5000.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "III.i",
+      "section_code": "III",
+      "section_title": "Genel Hususlar",
+      "title": "ÖTR-KTR genel husus farkları ve gerekçeleri",
+      "earned": 0.8,
+      "max": 1.0,
+      "percent": 80.0,
+      "status": "full",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "none",
+      "finding": "Kapsam 86%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "ÖTR'ye göre KTR'de kanatçık kalınlığı artırılmış, gerekçesi flutter dayanımıdır; uçuş performansına etkisi minimumdur."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "III.ii",
+      "section_code": "III",
+      "section_title": "Genel Hususlar",
+      "title": "Takım 6-15 kişi; sayı yazılı teyit",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 80%, kanıt 100%, teknik 85%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Takımımız 9 kişiden oluşmaktadır.",
+        "Bu sayı yazılı olarak teyit edilir."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "III.iii",
+      "section_code": "III",
+      "section_title": "Genel Hususlar",
+      "title": "A1: tüm üyeler lise öğrencisi; TC numaraları",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 76%, kanıt 100%, teknik 85%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Tüm üyelerimiz lise öğrencisidir.",
+        "TC numaraları: 123******01, 109******21.",
+        "Bu durum teyit edilir."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "III.iv",
+      "section_code": "III",
+      "section_title": "Genel Hususlar",
+      "title": "ÖTR/KTR hedef irtifa; fark <%5; m ve ft",
+      "earned": 0.9,
+      "max": 1.0,
+      "percent": 90.0,
+      "status": "full",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "none",
+      "finding": "Kapsam 84%, kanıt 100%, teknik 100%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "ÖTR hedef irtifa 12000 ft, KTR hedef irtifa 12000 ft; fark %0 olup %5'in altındadır.",
+        "İrtifa 12000 ft (3658 m)."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "III.v",
+      "section_code": "III",
+      "section_title": "Genel Hususlar",
+      "title": "Üyeler A Grubu başka takımda değil; yazılı teyit",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 82%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Üyelerimizin A Grubu içinde başka takımda yer almadığı teyit edilir."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "III.vi",
+      "section_code": "III",
+      "section_title": "Genel Hususlar",
+      "title": "Önceki derece kurallarına uyum",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 90%, kanıt 100%, teknik 85%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Önceki derece bulunmamaktadır; kurallara uygunluk teyit edilir."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "III.vii",
+      "section_code": "III",
+      "section_title": "Genel Hususlar",
+      "title": "Danışman uygun nitelik; 18+; yazılı teyit",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 79%, kanıt 100%, teknik 85%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Danışmanımız fizik öğretmenidir, 18 yaş üstüdür ve roket deneyimi vardır.",
+        "Teyit edilir."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IV.i",
+      "section_code": "IV",
+      "section_title": "Operasyonel Konsept",
+      "title": "Operasyon konsepti, uçuş grafiği/tablosu, x1-x5/t1",
+      "earned": 9.9,
+      "max": 10.0,
+      "percent": 99.0,
+      "status": "full",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "none",
+      "finding": "Kapsam 100%, kanıt 100%, teknik 100%, şablon 90%, yazım 100%.",
+      "evidence": [
+        "x1=3658 m apogee, x2=3000 m, x3=1500 m sürükleme paraşütü, x4=300 m ana paraşüt, x5=150 m.",
+        "Uçuş profili: t0=0 s kalkış, t1=18 s apogee.",
+        "Zaman/irtifa/hız tablosu ve uçuş grafiği eklenmiştir (Şekil 1, Tablo 1)."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IV.ii",
+      "section_code": "IV",
+      "section_title": "Operasyonel Konsept",
+      "title": "Roket ve görev yükü konum belirleyici sistemler; yer istasyonu mimarisi",
+      "earned": 1.2,
+      "max": 3.0,
+      "percent": 40.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 65%, kanıt 50%, teknik 85%, şablon 90%, yazım 100%. Puan tavanı uygulandı (%40): Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+      "evidence": [
+        "Roket ve görev yükü için ayrı GPS vericileri kullanılır; yer istasyonuna 433 MHz radyo ile veri iletilir.",
+        "Veri mimarisi şemada gösterilmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "V.i",
+      "section_code": "V",
+      "section_title": "Kurtarma Sistemi",
+      "title": "ÖTR-KTR kurtarma sistemi farkları",
+      "earned": 7.3,
+      "max": 10.0,
+      "percent": 73.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 22%, kanıt 100%, teknik 100%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Kurtarma sisteminde sürükleme paraşütü çapı 0.6 m'den 0.7 m'ye çıkarılmıştır."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "V.ii",
+      "section_code": "V",
+      "section_title": "Kurtarma Sistemi",
+      "title": "Nihai kurtarma mimarisi; bağımsız görev yükü paraşütü; açılma sıralaması",
+      "earned": 4.0,
+      "max": 10.0,
+      "percent": 40.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "high",
+      "finding": "Kapsam 75%, kanıt 50%, teknik 100%, şablon 90%, yazım 100%. Puan tavanı uygulandı (%40): Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+      "evidence": [
+        "Açılma sıralaması: apogee'de sürükleme, 300 m'de ana paraşüt.",
+        "Görev yükü bağımsız ve ayrı bir paraşütle kurtarılır.",
+        "Bağlantılar çelik halka iledir."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "V.iii",
+      "section_code": "V",
+      "section_title": "Kurtarma Sistemi",
+      "title": "Paraşüt geometri/malzeme/renk/tasarım parametreleri",
+      "earned": 2.0,
+      "max": 5.0,
+      "percent": 40.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 29%, kanıt 67%, teknik 100%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%40): Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+      "evidence": [
+        "Ana paraşüt: yarımküre, ripstop naylon, turuncu, çap 1.8 m."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "V.iv",
+      "section_code": "V",
+      "section_title": "Kurtarma Sistemi",
+      "title": "Paraşüt seçim optimizasyonu (metodoloji, kısıt, alternatif)",
+      "earned": 6.0,
+      "max": 15.0,
+      "percent": 40.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "high",
+      "finding": "Kapsam 79%, kanıt 33%, teknik 35%, şablon 90%, yazım 100%. Puan tavanı uygulandı (%40): Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+      "evidence": [
+        "Optimizasyon metodolojisi: girdi olarak kütle ve hedef iniş hızı, kısıt olarak maksimum açılma yükü alınmış; alternatif çaplar değerlendirilmiş ve nihai seçim 1.8 m olmuştur."
+      ],
+      "missing_evidence": [
+        "Beklenen tablo bulunamadı.",
+        "Beklenen hesap/sayısal değerlendirme bulunamadı.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Hesap/denklem isteniyor ama bulunamadı."
+      ],
+      "recommendation": "Tablo ekleyin ve cevapta açıkça referans verin. Hesap/sayısal değerlendirme ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "V.v",
+      "section_code": "V",
+      "section_title": "Kurtarma Sistemi",
+      "title": "Nihai iniş hızı hesapları; denklemler",
+      "earned": 8.1,
+      "max": 10.0,
+      "percent": 81.0,
+      "status": "full",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "none",
+      "finding": "Kapsam 51%, kanıt 100%, teknik 100%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Terminal hız v = sqrt(2mg / (rho * Cd * A)) = 6.2 m/s olarak hesaplanmıştır.",
+        "Şartname ≤ 8 m/s şartı sağlanır."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "V.vi",
+      "section_code": "V",
+      "section_title": "Kurtarma Sistemi",
+      "title": "Açılma anındaki yükler; güvenlik katsayısı; malzeme doğrulama",
+      "earned": 8.1,
+      "max": 10.0,
+      "percent": 81.0,
+      "status": "full",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "none",
+      "finding": "Kapsam 50%, kanıt 100%, teknik 100%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Açılma kuvveti F = 1/2 * rho * v^2 * Cd * A = 480 N.",
+        "Güvenlik katsayısı 1.5 ile malzeme doğrulanmıştır."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "V.vii",
+      "section_code": "V",
+      "section_title": "Kurtarma Sistemi",
+      "title": "Mekanik/elektrik bağlantılar; paketleme; UKB tetikleme; montaj",
+      "earned": 1.0,
+      "max": 5.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 55%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Mekanik bağlantılar, kablolama ve UKB tetikleme paketlemesi anlatılmıştır."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "V.viii",
+      "section_code": "V",
+      "section_title": "Kurtarma Sistemi",
+      "title": "ÖTR ayırma getiri-götürü özeti ve KTR eniyilemesi",
+      "earned": 3.0,
+      "max": 15.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "high",
+      "finding": "Kapsam 53%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "ÖTR ayırma sistemi getiri-götürü özeti verilmiş, KTR'de eniyileme yapılmıştır."
+      ],
+      "missing_evidence": [
+        "Beklenen tablo bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Tablo ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "V.ix",
+      "section_code": "V",
+      "section_title": "Kurtarma Sistemi",
+      "title": "Konum bilgisinin yer istasyonuna kesintisiz iletimi",
+      "earned": 1.0,
+      "max": 5.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 42%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Konum bilgisi yer istasyonuna kesintisiz iletilir."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "V.x",
+      "section_code": "V",
+      "section_title": "Kurtarma Sistemi",
+      "title": "Sıkı geçme yok; shear pin; ÖTR getiri-götürü; KTR optimizasyon",
+      "earned": 11.1,
+      "max": 15.0,
+      "percent": 74.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 71%, kanıt 50%, teknik 85%, şablon 90%, yazım 100%.",
+      "evidence": [
+        "Sıkı geçme parça kullanılmamıştır; shear pin (3 adet M2 naylon) kullanılır.",
+        "ÖTR getiri-götürü özeti ve KTR optimizasyonu verilmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen tablo bulunamadı."
+      ],
+      "recommendation": "Tablo ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "V.xi",
+      "section_code": "V",
+      "section_title": "Kurtarma Sistemi",
+      "title": "Ayırma sistemi hesapları; shear-pin planı; yer testi; ≤30 sn video",
+      "earned": 12.0,
+      "max": 20.0,
+      "percent": 60.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.8,
+      "risk_level": "low",
+      "finding": "Kapsam 78%, kanıt 80%, teknik 70%, şablon 90%, yazım 100%. Puan tavanı uygulandı (%60): Teknik çizim/CAD isteniyor ama görsel yok.",
+      "evidence": [
+        "Shear pin kesme kuvveti hesabı: gerekli basınç P = F/A = 0.12 MPa, SGG hacmi 0.8 L.",
+        "Kapalı hacimde prototip yer testi yapılmış, 28 saniyelik video kanıtı: https://drive.google.com/file/test30sn."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VI.i",
+      "section_code": "VI",
+      "section_title": "Görev Yükü",
+      "title": "ÖTR-KTR görev yükü tasarım farkları",
+      "earned": 2.0,
+      "max": 10.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "high",
+      "finding": "Kapsam 25%, kanıt 100%, teknik 70%, şablon 90%, yazım 40%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Görev yükü gövdesi hafifletilmiştir."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VI.ii",
+      "section_code": "VI",
+      "section_title": "Görev Yükü",
+      "title": "Nihai kütle bütçesi; toplam ≥4.0 kg; optimizasyon",
+      "earned": 4.5,
+      "max": 10.0,
+      "percent": 45.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.72,
+      "risk_level": "high",
+      "finding": "Kapsam 39%, kanıt 100%, teknik 100%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%45): Eniyileme/metodoloji/alternatif belirtilmemiş.",
+      "evidence": [
+        "Görev yükü toplam kütlesi 4.3 kg'dır (minimum 4.0 kg sağlanır).",
+        "Alt bileşenler Tablo 3."
+      ],
+      "missing_evidence": [
+        "Eniyileme/metodoloji/alternatif belirtilmemiş."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VI.iii",
+      "section_code": "VI",
+      "section_title": "Görev Yükü",
+      "title": "Bilimsel görev fonksiyonları ve optimizasyon (puansız)",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "missing",
+      "is_unscored": true,
+      "confidence": 0.5,
+      "risk_level": "info",
+      "finding": "Cevap bulunamadı veya CEVAP alanı boş.",
+      "evidence": [
+        "."
+      ],
+      "missing_evidence": [
+        "Bu madde için içerik girilmemiş."
+      ],
+      "recommendation": "'Bilimsel görev fonksiyonları ve optimizasyon (puansız)' maddesini CEVAP alanının altında, gereksinim metnindeki tüm alt şartları karşılayacak şekilde doldurun.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VI.iv",
+      "section_code": "VI",
+      "section_title": "Görev Yükü",
+      "title": "Bilimsel görev yükü apogee'de ayrılmalı; veri ≥5 Hz (puansız)",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "weak",
+      "is_unscored": true,
+      "confidence": 0.6,
+      "risk_level": "info",
+      "finding": "Kapsam 91%, kanıt 100%, teknik 100%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Bilimsel görev yükü apogee'de ayrılır; veri 10 Hz ile yer istasyonuna indirilir."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VI.v",
+      "section_code": "VI",
+      "section_title": "Görev Yükü",
+      "title": "Canlı/aşındırıcı/radyoaktif yok; saha riski kontrol (puansız)",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "full",
+      "is_unscored": true,
+      "confidence": 0.9,
+      "risk_level": "info",
+      "finding": "Kapsam 86%, kanıt 100%, teknik 70%, şablon 90%, yazım 100%.",
+      "evidence": [
+        "Canlı organizma, aşındırıcı kimyasal veya radyoaktif materyal kullanılmamaktadır.",
+        "Saha riski kontrol edilebilir; teyit edilir."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VI.vi",
+      "section_code": "VI",
+      "section_title": "Görev Yükü",
+      "title": "Turuncu; buzzer 100 m; flaşlı ışık; ID/Ad/Tel; teknik çizim",
+      "earned": 9.4,
+      "max": 10.0,
+      "percent": 94.0,
+      "status": "full",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "none",
+      "finding": "Kapsam 83%, kanıt 100%, teknik 100%, şablon 90%, yazım 100%.",
+      "evidence": [
+        "Görev yükü turuncu renktedir; 100 m'den duyulabilen buzzer, flaşlı ışık ve Takım ID/Takım Adı/Telefon siyah büyük yazı ile yazılmıştır."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VI.vii",
+      "section_code": "VI",
+      "section_title": "Görev Yükü",
+      "title": "Görev yükü sıkışmasını önleyen tasarım ve optimizasyon",
+      "earned": 6.0,
+      "max": 15.0,
+      "percent": 40.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "high",
+      "finding": "Kapsam 42%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%40): Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+      "evidence": [
+        "Görev yükünün gövdede aşağı hareketini önleyen kademeli durdurucu tasarlanmış ve optimize edilmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VI.viii",
+      "section_code": "VI",
+      "section_title": "Görev Yükü",
+      "title": "3B teknik resim; exploded CAD; bileşen kullanımları",
+      "earned": 7.7,
+      "max": 10.0,
+      "percent": 77.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 49%, kanıt 100%, teknik 85%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Exploded CAD görseli ve bileşen kullanımları Şekil 6'da verilmiştir."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VII.i",
+      "section_code": "VII",
+      "section_title": "Aerodinamik",
+      "title": "ÖTR-KTR OpenRocket tasarım farkları",
+      "earned": 7.0,
+      "max": 10.0,
+      "percent": 70.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 25%, kanıt 100%, teknik 85%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "OpenRocket tasarımında burun konisi uzunluğu güncellenmiştir; ekran görüntüsü Şekil 7."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VII.ii",
+      "section_code": "VII",
+      "section_title": "Aerodinamik",
+      "title": "Yüzey pürüzlülüğü µm; malzeme işlemleri; Regular Paint 60 µm",
+      "earned": 11.7,
+      "max": 15.0,
+      "percent": 78.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 57%, kanıt 67%, teknik 100%, şablon 90%, yazım 100%. Puan tavanı uygulandı (%80): Yazılı teyit cümlesi bulunamadı.",
+      "evidence": [
+        "OpenRocket component finish değeri 60 µm (Regular Paint) olarak güncellenmiştir; gövde ve kanatçık yüzey işlemleri yapılmıştır."
+      ],
+      "missing_evidence": [
+        "Beklenen yazılı teyit cümlesi bulunamadı.",
+        "Yazılı teyit cümlesi bulunamadı."
+      ],
+      "recommendation": "Yazılı teyit cümlesi ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VII.iii",
+      "section_code": "VII",
+      "section_title": "Aerodinamik",
+      "title": "Dış çap sabit; kapak-gövde boşluğu ≤0.1 mm; teknik çizim",
+      "earned": 2.4,
+      "max": 3.0,
+      "percent": 80.0,
+      "status": "full",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "none",
+      "finding": "Kapsam 47%, kanıt 100%, teknik 100%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Uçuş ekseni boyunca dış çap sabittir; kapak-gövde boşluğu 0.08 mm.",
+        "Teknik çizim Şekil 8."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VII.iv",
+      "section_code": "VII",
+      "section_title": "Aerodinamik",
+      "title": "0.3 Mach stabilite 1.5-2.5; denklemler; OpenRocket görüntüsü",
+      "earned": 12.6,
+      "max": 15.0,
+      "percent": 84.0,
+      "status": "full",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "none",
+      "finding": "Kapsam 70%, kanıt 75%, teknik 100%, şablon 90%, yazım 100%.",
+      "evidence": [
+        "0.3 Mach'ta stabilite 1.9 cal olarak hesaplanmıştır (1.5-2.5 aralığında).",
+        "Denklemler ve OpenRocket ekran görüntüsü verilmiştir; optimizasyon yapılmıştır."
+      ],
+      "missing_evidence": [
+        "Beklenen denklem bulunamadı."
+      ],
+      "recommendation": "Denklem ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VII.v",
+      "section_code": "VII",
+      "section_title": "Aerodinamik",
+      "title": "Gereksiz çıkıntı yok; teknik çizim ve teyit",
+      "earned": 2.1,
+      "max": 3.0,
+      "percent": 70.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 62%, kanıt 67%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%80): Yazılı teyit cümlesi bulunamadı.",
+      "evidence": [
+        "Sensör/anten dışında gereksiz çıkıntı yoktur; teknik çizim ve teyit verilmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen yazılı teyit cümlesi bulunamadı.",
+        "Yazılı teyit cümlesi bulunamadı."
+      ],
+      "recommendation": "Yazılı teyit cümlesi ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VII.vi",
+      "section_code": "VII",
+      "section_title": "Aerodinamik",
+      "title": "Rampadan çıkış hızı ≥15 m/s; denklemler; yazılı teyit",
+      "earned": 0.0,
+      "max": 10.0,
+      "percent": 0.0,
+      "status": "critical_risk",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "critical",
+      "finding": "Kapsam 62%, kanıt 50%, teknik 35%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Rampadan çıkış hızı denklemle hesaplanmış ve 12 m/s bulunmuştur.",
+        "Teyit edilir."
+      ],
+      "missing_evidence": [
+        "Beklenen denklem bulunamadı.",
+        "Beklenen hesap/sayısal değerlendirme bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Hesap/denklem isteniyor ama bulunamadı."
+      ],
+      "recommendation": "Denklem ekleyin ve cevapta açıkça referans verin. Hesap/sayısal değerlendirme ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [
+        "Rampadan çıkış hızı 12 m/s (A1 için min 15 m/s altında)."
+      ],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.i",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "ÖTR-KTR yapısal tasarım farkları",
+      "earned": 2.0,
+      "max": 10.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "high",
+      "finding": "Kapsam 6%, kanıt 100%, teknik 70%, şablon 90%, yazım 40%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Gövde et kalınlığı artırılmıştır."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.ii",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "≥3 basınç dengeleme deliği (3.0-4.5 mm); teknik çizim",
+      "earned": 2.3,
+      "max": 3.0,
+      "percent": 76.7,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 36%, kanıt 100%, teknik 100%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Ön/orta/arka bölgelerde 4.0 mm çapında 3 adet basınç dengeleme deliği vardır."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.iii",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Uçuş/taşıma/rampa yüklerine dayanım; optimizasyon",
+      "earned": 3.0,
+      "max": 15.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "high",
+      "finding": "Kapsam 63%, kanıt 33%, teknik 35%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Uçuş, taşıma ve rampa yüklerine dayanım analizi yapılmış ve optimize edilmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen hesap/sayısal değerlendirme bulunamadı.",
+        "Beklenen tablo bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Hesap/denklem isteniyor ama bulunamadı."
+      ],
+      "recommendation": "Hesap/sayısal değerlendirme ekleyin ve cevapta açıkça referans verin. Tablo ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.iv",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Aerodinamik yüzeylerde PVC/kraft/PLA yok",
+      "earned": 0.6,
+      "max": 3.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 48%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Aerodinamik yüzeylerde PVC, kraft veya PLA kullanılmamıştır; karbon fiber tercih edilmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen yazılı teyit cümlesi bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Yazılı teyit cümlesi bulunamadı."
+      ],
+      "recommendation": "Yazılı teyit cümlesi ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.v",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Gövde/kanatçık/burun yükleri; denklemler ve dayanım ispatı",
+      "earned": 2.0,
+      "max": 10.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "high",
+      "finding": "Kapsam 69%, kanıt 33%, teknik 35%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Gövde/kanatçık/burun yükleri denklemlerle hesaplanmış, dayanım ispatlanmıştır."
+      ],
+      "missing_evidence": [
+        "Beklenen denklem bulunamadı.",
+        "Beklenen hesap/sayısal değerlendirme bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Hesap/denklem isteniyor ama bulunamadı."
+      ],
+      "recommendation": "Denklem ekleyin ve cevapta açıkça referans verin. Hesap/sayısal değerlendirme ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.vi",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Kanatçık flutter dayanımı; denklemler ve hesaplar",
+      "earned": 8.4,
+      "max": 10.0,
+      "percent": 84.0,
+      "status": "full",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "none",
+      "finding": "Kapsam 61%, kanıt 100%, teknik 100%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Kanatçık flutter hızı V_f = 250 m/s olarak hesaplanmıştır; uçuş hızının üzerindedir."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.vii",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Kanatçık montaj stratejisi; CAD; kuvvet/moment; optimizasyon",
+      "earned": 7.5,
+      "max": 15.0,
+      "percent": 50.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.75,
+      "risk_level": "low",
+      "finding": "Kapsam 62%, kanıt 50%, teknik 35%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%50): Hesap/denklem isteniyor ama bulunamadı.",
+      "evidence": [
+        "Kanatçık montaj stratejisi CAD ile gösterilmiş, kuvvet/moment dayanımı optimize edilmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Beklenen hesap/sayısal değerlendirme bulunamadı.",
+        "Hesap/denklem isteniyor ama bulunamadı."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin. Hesap/sayısal değerlendirme ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.viii",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Burun omuzluğu / gövde dış çap oranı ≥1.5; teknik çizim",
+      "earned": 2.3,
+      "max": 3.0,
+      "percent": 76.7,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 50%, kanıt 100%, teknik 85%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Burun omuzluğu giriş / gövde dış çap oranı 1.8'dir."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.ix",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "≥2 ray butonu; güçlendirilmiş bölge; sökülme önlemi; çizim",
+      "earned": 1.0,
+      "max": 5.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 56%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "En az iki ray butonu güçlendirilmiş bölgeye monte edilmiştir; sökülme önlemi vardır."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.x",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Ağırlık merkezi iki ray butonu arasında; teknik çizim",
+      "earned": 0.8,
+      "max": 1.0,
+      "percent": 80.0,
+      "status": "full",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "none",
+      "finding": "Kapsam 76%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Ağırlık merkezi iki ray butonu arasındadır."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.xi",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Anahtarlar nozuldan ≤2.5 m; teknik çizim",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 78%, kanıt 50%, teknik 100%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "UKB ve görev yükü anahtarları nozuldan 1.8 m mesafededir."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.xii",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Anahtar için vida/kapak gerekmemeli; görsel ve çizim",
+      "earned": 0.8,
+      "max": 1.0,
+      "percent": 80.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 66%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Anahtar için vida/kapak gerekmez; görsel verilmiştir."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.xiii",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Gövde/burun et kalınlığı mm; dayanım ispatı; teknik resim",
+      "earned": 8.7,
+      "max": 10.0,
+      "percent": 87.0,
+      "status": "full",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "none",
+      "finding": "Kapsam 69%, kanıt 100%, teknik 100%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Gövde et kalınlığı 2.5 mm, burun 3 mm; dayanım ispatı ve teknik resim vardır."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.xiv",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Ayırma sistemi entegrasyonu; aşama/sorumlu; maks 2 kişi",
+      "earned": 2.0,
+      "max": 10.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "high",
+      "finding": "Kapsam 46%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Ayırma sistemi son aşamada, en fazla iki kişi ile entegre edilir."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.xv",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Burun/gövde üretim metotları; teknik resimler",
+      "earned": 7.6,
+      "max": 10.0,
+      "percent": 76.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 58%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Burun/gövde üretim metotları ve teknik resimler verilmiştir."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.xvi",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "İç yapısalların üretim metotları; teknik resimler",
+      "earned": 7.6,
+      "max": 10.0,
+      "percent": 76.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 58%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "İç yapısalların üretim metotları teknik resimlerle açıklanmıştır."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.xvii",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Roket montaj stratejisi; CAD; minimum efor/zaman; optimizasyon",
+      "earned": 10.1,
+      "max": 15.0,
+      "percent": 67.3,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 58%, kanıt 67%, teknik 70%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Roket montaj stratejisi CAD ile minimum efor/zaman için optimize edilmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.xviii",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Motor montajı en son; tedbirler ve sorumlular",
+      "earned": 7.7,
+      "max": 10.0,
+      "percent": 77.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 62%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Motor montajı tüm montaj tamamlandıktan sonra en son yapılır; tedbirler ve sorumlular belirtilmiştir."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.xix",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Entegrasyon cıvataları; boyut ve malzeme; görsel teyit",
+      "earned": 2.4,
+      "max": 3.0,
+      "percent": 80.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 70%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Entegrasyon cıvatalarının boyut ve malzemesi belirtilmiş, görsel teyit verilmiştir."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "VIII.xx",
+      "section_code": "VIII",
+      "section_title": "Yapısal",
+      "title": "Motor montaj yapısalları motor ölçü/toleranslarına uygun",
+      "earned": 2.3,
+      "max": 3.0,
+      "percent": 76.7,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 59%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Motor montaj yapısalları motor ölçü/toleranslarına uygundur; çizimle teyit."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.i",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "ÖTR-KTR UKB mimarisi farkları",
+      "earned": 2.0,
+      "max": 10.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "high",
+      "finding": "Kapsam 29%, kanıt 50%, teknik 70%, şablon 90%, yazım 40%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "UKB mimarisinde yedek kart eklenmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.ii",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Ana ve yedek iki farklı UKB",
+      "earned": 0.6,
+      "max": 3.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 42%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Ana ve yedek olmak üzere iki farklı UKB kullanılır."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.iii",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Ana UKB ticari Sky Logic V2",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 66%, kanıt 100%, teknik 85%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Ana UKB zorunlu ticari Sky Logic V2'dir."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.iv",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Yedek UKB opsiyonel ticari/özgün; getiri-götürü",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 70%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Yedek UKB özgün tasarımdır; getiri-götürü özeti verilmiştir."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.v",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Rampadan uçuş sonuna kesintisiz telemetri; şema",
+      "earned": 1.0,
+      "max": 5.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 53%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Rampadan uçuş sonuna kadar kesintisiz telemetri sağlanır; şema verilmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.vi",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Özgün UKB optimizasyon (puansız)",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "missing",
+      "is_unscored": true,
+      "confidence": 0.5,
+      "risk_level": "info",
+      "finding": "Cevap bulunamadı veya CEVAP alanı boş.",
+      "evidence": [
+        "."
+      ],
+      "missing_evidence": [
+        "Bu madde için içerik girilmemiş."
+      ],
+      "recommendation": "'Özgün UKB optimizasyon (puansız)' maddesini CEVAP alanının altında, gereksinim metnindeki tüm alt şartları karşılayacak şekilde doldurun.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.vii",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Özgün UKB algoritması özgün; ekip/yetkinlik/süreç (puansız)",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "weak",
+      "is_unscored": true,
+      "confidence": 0.6,
+      "risk_level": "info",
+      "finding": "Kapsam 74%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Algoritma özgündür; ekip ve süreç anlatılmıştır."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.viii",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Özgün UKB algoritmasının nihai hali (puansız)",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "weak",
+      "is_unscored": true,
+      "confidence": 0.6,
+      "risk_level": "info",
+      "finding": "Kapsam 48%, kanıt 50%, teknik 70%, şablon 90%, yazım 40%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Algoritmanın nihai hali verilmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.ix",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Özgün/opsiyonel UKB ile zorunlu UKB bağımsız çalışmalı",
+      "earned": 0.6,
+      "max": 3.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 41%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Özgün UKB ile ticari UKB bağımsız çalışır."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.x",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Her UKB kendi işlemci/sensör/güç/kablolama yapısı",
+      "earned": 0.6,
+      "max": 3.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 66%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Her UKB kendi işlemci/sensör/güç/kablolama yapısına sahiptir."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xi",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "UKB'ler ayrılma eyleyicisine ortak hatlarla bağlı; enerji aktarımı engelli",
+      "earned": 1.0,
+      "max": 5.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 70%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "UKB'ler ayrılma eyleyicisine ortak hatla bağlanır; enerji aktarımı engellenmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xii",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Bir UKB bozulsa diğeri kurtarmayı tamamlamalı; risk/yedekleme analizi",
+      "earned": 1.0,
+      "max": 5.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 51%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Bir UKB bozulsa diğeri kurtarmayı tamamlar; risk/yedekleme analizi yapılmıştır."
+      ],
+      "missing_evidence": [
+        "Beklenen tablo bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Tablo ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xiii",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Özgün UKB algoritmasında ≥2 farklı sensör tipi (puansız)",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "missing",
+      "is_unscored": true,
+      "confidence": 0.5,
+      "risk_level": "info",
+      "finding": "Cevap bulunamadı veya CEVAP alanı boş.",
+      "evidence": [
+        "."
+      ],
+      "missing_evidence": [
+        "Bu madde için içerik girilmemiş."
+      ],
+      "recommendation": "'Özgün UKB algoritmasında ≥2 farklı sensör tipi (puansız)' maddesini CEVAP alanının altında, gereksinim metnindeki tüm alt şartları karşılayacak şekilde doldurun.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xiv",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Özgün UKB algoritmasında ≥3 farklı sensör verisi (puansız)",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "missing",
+      "is_unscored": true,
+      "confidence": 0.5,
+      "risk_level": "info",
+      "finding": "Cevap bulunamadı veya CEVAP alanı boş.",
+      "evidence": [
+        "."
+      ],
+      "missing_evidence": [
+        "Bu madde için içerik girilmemiş."
+      ],
+      "recommendation": "'Özgün UKB algoritmasında ≥3 farklı sensör verisi (puansız)' maddesini CEVAP alanının altında, gereksinim metnindeki tüm alt şartları karşılayacak şekilde doldurun.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xv",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Farklı UKB'lere bağlı sensörler aynı olabilir; ortaklama anlatılmalı",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 70%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Farklı UKB'lere bağlı sensörlerin ortaklaması anlatılmıştır."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xvi",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Kurtarma tetiklemesi için ≥2 bağımsız kriter; GPS/sayaç olmamalı (puansız)",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "full",
+      "is_unscored": true,
+      "confidence": 0.9,
+      "risk_level": "info",
+      "finding": "Kapsam 100%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Kurtarma tetiklemesi için apogee ve irtifa eşiği olmak üzere iki bağımsız kriter; GPS/sayaç kullanılmaz."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xvii",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Sensör verileri filtrelenerek kullanılmalı (puansız)",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "weak",
+      "is_unscored": true,
+      "confidence": 0.6,
+      "risk_level": "info",
+      "finding": "Kapsam 60%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Sensör verileri Kalman filtresi ile filtrelenir."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xviii",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Özgün UKB haberleşme veya ayrı haberleşme sistemi (puansız)",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "weak",
+      "is_unscored": true,
+      "confidence": 0.6,
+      "risk_level": "info",
+      "finding": "Kapsam 67%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Özgün UKB'nin ayrı haberleşme sistemi vardır."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xix",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Dijital olmayan sistemler için ara elektronik bileşen",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 64%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Dijital olmayan sistemler için ara elektronik bileşen kullanılır."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xx",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "UKB'ler arasında elektriksel/kablosuz bağlantı olmamalı",
+      "earned": 0.6,
+      "max": 3.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 60%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "UKB'ler arasında elektriksel veya kablosuz bağlantı yoktur; izole edilmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen yazılı teyit cümlesi bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Yazılı teyit cümlesi bulunamadı."
+      ],
+      "recommendation": "Yazılı teyit cümlesi ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xxi",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Kurtarma istemsiz aktifleşmemeli; risk analizi",
+      "earned": 1.0,
+      "max": 5.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 48%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Kurtarma sistemi istemsiz aktifleşmez; risk analizi yapılmıştır."
+      ],
+      "missing_evidence": [
+        "Beklenen tablo bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Tablo ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xxii",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Sürekli veri alan yer istasyonu",
+      "earned": 1.0,
+      "max": 5.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 44%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Roket ve görev yükünden sürekli veri alan yer istasyonu vardır."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xxiii",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Anten seçimi optimizasyonu; ÖTR getiri-götürü",
+      "earned": 2.0,
+      "max": 10.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "high",
+      "finding": "Kapsam 38%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Alıcı-verici anten seçimi optimize edilmiş; ÖTR getiri-götürü özeti verilmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen tablo bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Tablo ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xxiv",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "RF güç ve link bant genişliği bütçesi; ÖTR/KTR değişim",
+      "earned": 2.0,
+      "max": 5.0,
+      "percent": 40.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 47%, kanıt 67%, teknik 35%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%40): Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+      "evidence": [
+        "RF modül gücü 100 mW, link bütçesi tablosu verilmiştir; ÖTR/KTR değişimi açıklanmıştır."
+      ],
+      "missing_evidence": [
+        "Beklenen hesap/sayısal değerlendirme bulunamadı.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Hesap/denklem isteniyor ama bulunamadı."
+      ],
+      "recommendation": "Hesap/sayısal değerlendirme ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xxv",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Aviyonik titreşim/basınç/şok seçimi; ≥%20 tolerans",
+      "earned": 3.5,
+      "max": 5.0,
+      "percent": 70.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 67%, kanıt 50%, teknik 85%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Aviyonik titreşim/basınç/şok için en az %20 tolerans ile seçilmiştir."
+      ],
+      "missing_evidence": [
+        "Beklenen tablo bulunamadı."
+      ],
+      "recommendation": "Tablo ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xxvi",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Güç devrelerinde mekanik key switch",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 48%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Güç devrelerinde mekanik key switch kullanılır."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xxvii",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Anahtar kapalıyken hiçbir sisteme güç gitmemeli",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 62%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Anahtar kapalıyken hiçbir sisteme güç gitmez."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xxviii",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "UKB enerjilendiğinde başka sistem istemsiz aktifleşmemeli",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 75%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "UKB enerjilendiğinde başka sistem istemsiz aktifleşmez."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xxix",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Anahtar üzerinde ışık/sesli uyarı; gömülü tasarım",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 89%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Anahtar üzerinde ışık/sesli uyarı vardır; gövdeye gömülüdür."
+      ],
+      "missing_evidence": [
+        "Beklenen teknik çizim/görsel bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Teknik çizim/CAD isteniyor ama görsel yok."
+      ],
+      "recommendation": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xxx",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "İp/şönt/tornavida ile UKB'ye enerji verilmemeli",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 80%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "İp/şönt/tornavida ile UKB'ye enerji verilmez."
+      ],
+      "missing_evidence": [
+        "Beklenen yazılı teyit cümlesi bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Yazılı teyit cümlesi bulunamadı."
+      ],
+      "recommendation": "Yazılı teyit cümlesi ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xxxi",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Li-Po kullanılıyorsa Li-Po Safe Bag",
+      "earned": 0.2,
+      "max": 1.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "medium",
+      "finding": "Kapsam 47%, kanıt 50%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Li-Po kullanılmakta olup Li-Po Safe Bag kullanılır."
+      ],
+      "missing_evidence": [
+        "Beklenen yazılı teyit cümlesi bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok.",
+        "Gerekli kanıt türlerinden hiçbiri bulunamadı.",
+        "Yazılı teyit cümlesi bulunamadı."
+      ],
+      "recommendation": "Yazılı teyit cümlesi ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "IX.xxxii",
+      "section_code": "IX",
+      "section_title": "Uçuş Kontrol Bilgisayarı (UKB)",
+      "title": "Özgün UKB prototip mimari ve test videoları (puansız)",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "missing",
+      "is_unscored": true,
+      "confidence": 0.5,
+      "risk_level": "info",
+      "finding": "Cevap bulunamadı veya CEVAP alanı boş.",
+      "evidence": [
+        "."
+      ],
+      "missing_evidence": [
+        "Bu madde için içerik girilmemiş."
+      ],
+      "recommendation": "'Özgün UKB prototip mimari ve test videoları (puansız)' maddesini CEVAP alanının altında, gereksinim metnindeki tüm alt şartları karşılayacak şekilde doldurun.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "X.i",
+      "section_code": "X",
+      "section_title": "Ekler",
+      "title": "Kontrol Listesi (EK-12 şablonu)",
+      "earned": 3.0,
+      "max": 15.0,
+      "percent": 20.0,
+      "status": "weak",
+      "is_unscored": false,
+      "confidence": 0.6,
+      "risk_level": "high",
+      "finding": "Kapsam 34%, kanıt 50%, teknik 85%, şablon 90%, yazım 40%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "EK-12 kontrol listesi doldurulmuştur."
+      ],
+      "missing_evidence": [
+        "Beklenen tablo bulunamadı.",
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Tablo ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "X.ii",
+      "section_code": "X",
+      "section_title": "Ekler",
+      "title": "Kütle Bütçesi (.xlsx; OpenRocket ile eşleşmeli)",
+      "earned": 14.3,
+      "max": 20.0,
+      "percent": 71.5,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 73%, kanıt 50%, teknik 85%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "Kütle bütçesi 12000_A1_ASPAN_T3K0001_kutlebutcesi.xlsx olarak eklenmiş, OpenRocket ile eşleşmektedir."
+      ],
+      "missing_evidence": [
+        "Beklenen tablo bulunamadı."
+      ],
+      "recommendation": "Tablo ekleyin ve cevapta açıkça referans verin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "X.iii",
+      "section_code": "X",
+      "section_title": "Ekler",
+      "title": "OpenRocket Tasarım Bilgi Çıktısı (PDF)",
+      "earned": 8.0,
+      "max": 10.0,
+      "percent": 80.0,
+      "status": "full",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "none",
+      "finding": "Kapsam 60%, kanıt 100%, teknik 85%, şablon 90%, yazım 70%.",
+      "evidence": [
+        "OpenRocket tasarım çıktısı 12000_A1_ASPAN_T3K0001_tasarimciktisi.pdf olarak eklenmiştir."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "XI.i",
+      "section_code": "XI",
+      "section_title": "Teşekkür",
+      "title": "Sponsorlar/finansman ve yardım edenler",
+      "earned": 0.0,
+      "max": 0.0,
+      "percent": null,
+      "status": "weak",
+      "is_unscored": true,
+      "confidence": 0.6,
+      "risk_level": "info",
+      "finding": "Kapsam 61%, kanıt 100%, teknik 70%, şablon 90%, yazım 70%. Puan tavanı uygulandı (%20): Cevap çok kısa ve teknik kanıt yok.",
+      "evidence": [
+        "Sponsorlarımıza ve danışmanımıza teşekkür ederiz."
+      ],
+      "missing_evidence": [
+        "Cevap çok kısa ve teknik kanıt yok."
+      ],
+      "recommendation": "Madde gereksinimlerinin her alt şartını ayrı paragrafta, sayısal kanıt ve referansla destekleyin.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    },
+    {
+      "id": "XII.i",
+      "section_code": "XII",
+      "section_title": "Referanslar",
+      "title": "Numaralı referanslar; köşeli atıflar [1],[4,5],[6-8]; standart stil",
+      "earned": 7.9,
+      "max": 10.0,
+      "percent": 79.0,
+      "status": "partial",
+      "is_unscored": false,
+      "confidence": 0.9,
+      "risk_level": "low",
+      "finding": "Kapsam 47%, kanıt 100%, teknik 85%, şablon 90%, yazım 100%.",
+      "evidence": [
+        "Metin içinde [1] ve [2,3] atıfları kullanılmıştır.",
+        "[1] Sutton, Rocket Propulsion Elements."
+      ],
+      "missing_evidence": [],
+      "recommendation": "Şablon notu: Metin içi köşeli atıf ve numaralı kaynak listesi aranır.",
+      "critical_risks": [],
+      "scored_by": "heuristic"
+    }
+  ],
+  "risks": [
+    {
+      "level": "critical",
+      "requirement_id": "VII.vi",
+      "title": "Rampadan çıkış hızı ≥15 m/s; denklemler; yazılı teyit",
+      "message": "Rampadan çıkış hızı 12 m/s (A1 için min 15 m/s altında).",
+      "recommendation": "Rampa çıkış hızını ≥15 m/s'e çıkarın; denklem ve hesapla doğrulayın."
+    },
+    {
+      "level": "critical",
+      "requirement_id": "X.filename",
+      "title": "X.filename",
+      "message": "KTR dosya adı şablona uymuyor (değerlendirmeye alınmama riski).",
+      "recommendation": "Nihai KTR dosyası PDF olmalı; bulunan uzantı: .docx."
+    },
+    {
+      "level": "high",
+      "requirement_id": "X.filename",
+      "title": "Dosya adı kuralı",
+      "message": "Nihai KTR dosyası PDF olmalı; bulunan uzantı: .docx.",
+      "recommendation": "KTR dosya adını şablona uygun hale getirin."
+    }
+  ],
+  "actions": [
+    {
+      "priority": 1,
+      "requirement_id": "VII.vi",
+      "title": "VII.vi — Rampadan çıkış hızı ≥15 m/s; denklemler; yazılı teyit düzeltilmeli",
+      "impact": "10 puan + eleme riski",
+      "suggestion": "Denklem ekleyin ve cevapta açıkça referans verin. Hesap/sayısal değerlendirme ekleyin ve cevapta açıkça referans verin."
+    },
+    {
+      "priority": 2,
+      "requirement_id": "IX.i",
+      "title": "IX.i — ÖTR-KTR UKB mimarisi farkları",
+      "impact": "+8 puan",
+      "suggestion": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin."
+    },
+    {
+      "priority": 2,
+      "requirement_id": "IX.v",
+      "title": "IX.v — Rampadan uçuş sonuna kesintisiz telemetri; şema",
+      "impact": "+4 puan",
+      "suggestion": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin."
+    },
+    {
+      "priority": 2,
+      "requirement_id": "IX.xi",
+      "title": "IX.xi — UKB'ler ayrılma eyleyicisine ortak hatlarla bağlı; enerji aktarımı engelli",
+      "impact": "+4 puan",
+      "suggestion": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin."
+    },
+    {
+      "priority": 2,
+      "requirement_id": "IX.xii",
+      "title": "IX.xii — Bir UKB bozulsa diğeri kurtarmayı tamamlamalı; risk/yedekleme analizi",
+      "impact": "+4 puan",
+      "suggestion": "Tablo ekleyin ve cevapta açıkça referans verin."
+    },
+    {
+      "priority": 2,
+      "requirement_id": "IX.xxi",
+      "title": "IX.xxi — Kurtarma istemsiz aktifleşmemeli; risk analizi",
+      "impact": "+4 puan",
+      "suggestion": "Tablo ekleyin ve cevapta açıkça referans verin."
+    },
+    {
+      "priority": 2,
+      "requirement_id": "IX.xxii",
+      "title": "IX.xxii — Sürekli veri alan yer istasyonu",
+      "impact": "+4 puan",
+      "suggestion": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin."
+    },
+    {
+      "priority": 2,
+      "requirement_id": "IX.xxiii",
+      "title": "IX.xxiii — Anten seçimi optimizasyonu; ÖTR getiri-götürü",
+      "impact": "+8 puan",
+      "suggestion": "Tablo ekleyin ve cevapta açıkça referans verin."
+    },
+    {
+      "priority": 2,
+      "requirement_id": "IX.xxiv",
+      "title": "IX.xxiv — RF güç ve link bant genişliği bütçesi; ÖTR/KTR değişim",
+      "impact": "+3 puan",
+      "suggestion": "Hesap/sayısal değerlendirme ekleyin ve cevapta açıkça referans verin."
+    },
+    {
+      "priority": 2,
+      "requirement_id": "V.ii",
+      "title": "V.ii — Nihai kurtarma mimarisi; bağımsız görev yükü paraşütü; açılma sıralaması",
+      "impact": "+6 puan",
+      "suggestion": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin."
+    },
+    {
+      "priority": 2,
+      "requirement_id": "V.iii",
+      "title": "V.iii — Paraşüt geometri/malzeme/renk/tasarım parametreleri",
+      "impact": "+3 puan",
+      "suggestion": "Teknik çizim/görsel ekleyin ve cevapta açıkça referans verin."
+    },
+    {
+      "priority": 2,
+      "requirement_id": "V.iv",
+      "title": "V.iv — Paraşüt seçim optimizasyonu (metodoloji, kısıt, alternatif)",
+      "impact": "+9 puan",
+      "suggestion": "Tablo ekleyin ve cevapta açıkça referans verin. Hesap/sayısal değerlendirme ekleyin ve cevapta açıkça referans verin."
+    }
+  ],
+  "filename_checks": {
+    "valid": false,
+    "detected": "12000_A1_ASPAN_T3K0001_KTR.docx",
+    "issues": [
+      "Nihai KTR dosyası PDF olmalı; bulunan uzantı: .docx."
+    ]
+  },
+  "attachments_checks": {
+    "checklist_found": true,
+    "mass_budget_found": true,
+    "openrocket_output_found": true,
+    "issues": []
+  },
+  "executive_summary": "Tahmini puan **290.5 / 551** (%52.7), güven 76%. Bu resmi jüri puanı değildir. **2 kritik risk** tespit edildi; bunlar puandan önce çözülmelidir. 5 madde boş/eksik. En hızlı puan kazançları için aşağıdaki 'Hızlı Aksiyonlar' bölümüne bakın.",
+  "downloads": {
+    "json": "/api/analyses/demo_mock/download/json",
+    "md": "/api/analyses/demo_mock/download/md",
+    "html": "/api/analyses/demo_mock/download/html"
+  }
+}

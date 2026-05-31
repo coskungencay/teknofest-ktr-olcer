@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# KTR Ölçer çıktıları ve önbellek
+reports/
+uploads/
+.cache/
+.env
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Gerçek/kişisel KTR dosyaları (repo kökü) — public repoda PAYLAŞMA
+# (gerçek isim/TC içerebilir). samples/ altındaki sentetik dosyalar hariç tutulmaz.
+/*.pdf
+/*.docx
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.pytest_cache/
